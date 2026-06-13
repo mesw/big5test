@@ -1,5 +1,13 @@
 # Qt Creator / CMake
-build/
+build/*
+!build/WebAssembly_Qt_6_8_3_single_threaded-Release/
+build/WebAssembly_Qt_6_8_3_single_threaded-Release/*
+!build/WebAssembly_Qt_6_8_3_single_threaded-Release/appBig5Wasm.wasm
+!build/WebAssembly_Qt_6_8_3_single_threaded-Release/appBig5Wasm.js
+!build/WebAssembly_Qt_6_8_3_single_threaded-Release/qtloader.js
+!build/WebAssembly_Qt_6_8_3_single_threaded-Release/qtlogo.svg
+!build/WebAssembly_Qt_6_8_3_single_threaded-Release/appBig5Wasm.html
+
 CMakeLists.txt.user*
 *.user
 *.autosave
