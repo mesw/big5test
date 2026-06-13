@@ -1,0 +1,267 @@
+[
+  {
+    "domain": "A",
+    "title": "Miellyttävyys",
+    "shortDescription": "Miellyttävyys heijastaa yksilöllisiä eroja siinä, kuinka paljon huomiota kiinnitetään yhteistyöhön ja sosiaaliseen harmoniaan. Miellyttävät yksilöt arvostavat toimeentuloa muiden kanssa.",
+    "description": "He ovat siksi huomaavaisia, ystävällisiä, anteliaita, avuliaita ja halukkaita tekemään kompromisseja omien etujensa suhteen muiden eduksi. Miellyttävillä ihmisillä on myös optimistinen näkemys ihmisluonnosta. He uskovat, että ihmiset ovat pohjimmiltaan rehellisiä, kunnollisia ja luotettavia. <br /><br /> Epämiellyttävät yksilöt asettavat oman etunsa muiden kanssa toimeentulon edelle. He eivät yleensä ole kiinnostuneita muiden hyvinvoinnista, eivätkä siksi todennäköisesti näe vaivaa muiden ihmisten eteen. Joskus heidän epäluuloisuutensa muiden motiiveja kohtaan saa heidät olemaan epäluuloisia, epäystävällisiä ja yhteistyöhaluttomia. <br /><br /> Miellyttävyys on selvästi eduksi suosion saavuttamisessa ja ylläpitämisessä. Miellyttävistä ihmisistä pidetään enemmän kuin epämiellyttävistä ihmisistä. Toisaalta miellyttävyys ei ole hyödyllistä tilanteissa, jotka vaativat kovia tai täysin objektiivisia päätöksiä. Epämiellyttävät ihmiset voivat olla erinomaisia tiedemiehiä, kriitikoita tai sotilaita.",
+    "results": [
+      {
+        "score": "low",
+        "text": "Pisteesi Miellyttävyydessä ovat alhaiset, mikä viittaa siihen, että olet vähemmän kiinnostunut muiden tarpeista kuin omistasi. Ihmiset näkevät sinut kovana, kriittisenä ja periksiantamattomana."
+      },
+      {
+        "score": "neutral",
+        "text": "Miellyttävyytesi taso on keskimääräinen, mikä osoittaa jonkin verran huolta muiden tarpeista, mutta yleensä haluttomuutta uhrata itseäsi muiden puolesta."
+      },
+      {
+        "score": "high",
+        "text": "Korkea pistemääräsi Miellyttävyydessä osoittaa vahvaa kiinnostusta muiden tarpeita ja hyvinvointia kohtaan. Olet miellyttävä, myötätuntoinen ja yhteistyökykyinen."
+      }
+    ],
+    "facets": [
+      {
+        "facet": 1,
+        "title": "Luottamus",
+        "text": "Henkilö, jolla on korkea luottamus, olettaa, että useimmat ihmiset ovat reiluja, rehellisiä ja heillä on hyvät aikomukset. Henkilöt, joiden luottamus on alhainen, näkevät muut itsekkäinä, kieroina ja mahdollisesti vaarallisina."
+      },
+      {
+        "facet": 2,
+        "title": "Moraali",
+        "text": "Tämän asteikon korkeat pistemäärät saavat henkilöt eivät näe tarvetta teeskentelylle tai manipuloinnille asioidessaan muiden kanssa, ja ovat siksi avoimia, suoria ja rehellisiä. Alhaiset pisteet saavat uskovat, että tietty määrä petosta sosiaalisissa suhteissa on välttämätöntä. Ihmisten on suhteellisen helppo tulla toimeen tämän asteikon suoraviivaisten korkeita pisteitä saavien kanssa. Heillä on yleensä vaikeampaa tulla toimeen tämän asteikon vähemmän suoraviivaisten alhaisia pisteitä saavien kanssa. On tehtävä selväksi, että alhaiset pisteet saavat eivät ole periaatteettomia tai moraalittomia; he ovat vain varovaisempia ja vähemmän halukkaita paljastamaan avoimesti koko totuutta."
+      },
+      {
+        "facet": 3,
+        "title": "Altruismi",
+        "text": "Altruistiset ihmiset kokevat muiden auttamisen aidosti palkitsevaksi. Tämän seurauksena he ovat yleensä halukkaita auttamaan niitä, jotka ovat avun tarpeessa. Altruistiset ihmiset kokevat, että asioiden tekeminen muiden eteen on pikemminkin itseilmaisun muoto kuin itsensä uhraamista. Tämän asteikon alhaiset pisteet saavat eivät erityisesti pidä avun tarpeessa olevien auttamisesta. Avunpyynnöt tuntuvat enemmänkin taakalta kuin mahdollisuudelta toteuttaa itseään."
+      },
+      {
+        "facet": 4,
+        "title": "Yhteistyö",
+        "text": "Yksilöt, jotka saavat korkeat pisteet tällä asteikolla, inhoavat konflikteja. He ovat täysin valmiita tekemään kompromisseja tai kieltämään omat tarpeensa tullakseen toimeen muiden kanssa. Ne, jotka saavat alhaiset pisteet tällä asteikolla, pelottelevat todennäköisemmin muita saadakseen tahtonsa läpi."
+      },
+      {
+        "facet": 5,
+        "title": "Vaatimattomuus",
+        "text": "Tämän asteikon korkeat pistemäärät saavat eivät halua väittää olevansa parempia kuin muut ihmiset. Joissakin tapauksissa tämä asenne voi johtua alhaisesta itseluottamuksesta tai itsetunnosta. Silti jotkut ihmiset, joilla on korkea itsetunto, pitävät epävaatimattomuutta sopimattomana. Ne, jotka ovat halukkaita kuvailemaan itseään paremmiksi, nähdään usein muiden silmissä epämiellyttävän ylimielisinä."
+      },
+      {
+        "facet": 6,
+        "title": "Myötätunto",
+        "text": "Ihmiset, jotka saavat korkeat pisteet tällä asteikolla, ovat pehmeäsydämisiä ja myötätuntoisia. He tuntevat muiden kivun ikään kuin omana ja heidät on helppo saada säälimään. Ihmisten kärsimys ei vaikuta voimakkaasti alhaisia pisteitä saaviin. He ylpeilevät tekemällä objektiivisia, järkeen perustuvia päätöksiä. He ovat enemmän kiinnostuneita totuudesta ja puolueettomasta oikeudenmukaisuudesta kuin armosta."
+      }
+    ],
+    "translated_by": "translated by Gemini"
+  },
+  {
+    "domain": "C",
+    "title": "Tunnollisuus",
+    "shortDescription": "Tunnollisuus koskee tapaa, jolla hallitsemme, säätelemme ja ohjaamme impulssejamme.",
+    "description": "Impulssit eivät ole luonnostaan pahoja; toisinaan aikataulupaineet vaativat nopeaa päätöksentekoa, ja ensimmäisen impulssin mukaan toimiminen voi olla tehokas vastaus. Myös leikin aikana, työn sijaan, spontaani ja impulsiivinen toiminta voi olla hauskaa. Impulsiiviset yksilöt voivat näyttää muiden silmissä värikkäiltä, hauskoilta seuralaisilta ja omaperäisiltä. <br /><br /> Silti impulssin mukaan toimiminen voi johtaa ongelmiin monin tavoin. Jotkut impulssit ovat epäsosiaalisia. Hallitsemattomat epäsosiaaliset teot eivät ainoastaan vahingoita muita yhteiskunnan jäseniä, vaan voivat myös johtaa rangaistukseen impulsiivisen teon tekijälle. Toinen ongelma impulsiivisissa teoissa on, että ne tuottavat usein välittömiä palkintoja, mutta epätoivottuja pitkäaikaisia seurauksia. Esimerkkejä ovat liiallinen sosiaalinen elämä, joka johtaa potkuihin työstä, loukkauksen sinkoaminen, joka aiheuttaa tärkeän suhteen rikkoutumisen, tai nautintoa tuottavien huumeiden käyttö, joka lopulta tuhoaa terveyden. <br /><br /> Impulsiivinen käyttäytyminen, vaikka se ei olisikaan vakavasti tuhoisaa, heikentää henkilön tehokkuutta merkittävästi. Impulsiivinen toiminta estää vaihtoehtoisten toimintatapojen harkitsemisen, joista osa olisi ollut viisaampia kuin impulsiivinen valinta. Impulsiivisuus suistaa ihmiset raiteiltaan myös projekteissa, jotka vaativat organisoituja vaiheita tai vaiheita. Impulsiivisen henkilön saavutukset ovat siksi pieniä, hajallaan ja epäjohdonmukaisia. <br /><br /> Älykkyyden tunnusmerkki, joka mahdollisesti erottaa ihmiset varhaisemmista elämänmuodoista, on kyky ajatella tulevia seurauksia ennen impulssin mukaan toimimista. Älykäs toiminta sisältää pitkän aikavälin tavoitteiden harkitsemista, reittien järjestämistä ja suunnittelua näihin tavoitteisiin sekä pysymistä tavoitteissaan lyhytikäisten impulssien edessä. Ajatus siitä, että älykkyys sisältää impulssien hallintaa, on hienosti kiteytetty termiin harkitsevaisuus, joka on vaihtoehtoinen nimi Tunnollisuuden osa-alueelle. Harkitsevainen tarkoittaa sekä viisasta että varovaista. <br /><br/> Henkilöt, jotka saavat korkeat pisteet Tunnollisuus-asteikolla, nähdään muiden silmissä älykkäinä. Korkean tunnollisuuden hyödyt ovat ilmeisiä. Tunnolliset yksilöt välttävät vaikeuksia ja saavuttavat korkean menestyksen tason tavoitteellisen suunnittelun ja sitkeyden avulla. Muut pitävät heitä myös älykkäinä ja luotettavina. Negatiivisena puolena he voivat olla pakonomaisia perfektionisteja ja työnarkomaaneja. Lisäksi erittäin tunnollisia yksilöitä voidaan pitää jäykkinä ja tylsinä. <br /><br /> Epätunnollisia ihmisiä voidaan kritisoida heidän epäluotettavuudestaan, kunnianhimon puutteestaan ja sääntöjen noudattamatta jättämisestä, mutta he kokevat monia lyhytikäisiä nautintoja eikä heitä koskaan kutsuta jäykiksi.",
+    "results": [
+      {
+        "score": "low",
+        "text": "Pisteesi Tunnollisuudessa ovat alhaiset, mikä osoittaa, että haluat elää hetkessä ja tehdä sitä, mikä tuntuu hyvältä nyt. Työsi on yleensä huolimatonta ja epäorganisoitua."
+      },
+      {
+        "score": "neutral",
+        "text": "Pisteesi Tunnollisuudessa ovat keskimääräiset. Tämä tarkoittaa, että olet kohtuullisen luotettava, järjestelmällinen ja itsehillintäinen."
+      },
+      {
+        "score": "high",
+        "text": "Pisteesi Tunnollisuudessa ovat korkeat. Tämä tarkoittaa, että asetat selkeät tavoitteet ja tavoittelet niitä päättäväisesti. Ihmiset pitävät sinua luotettavana ja ahkerana."
+      }
+    ],
+    "facets": [
+      {
+        "facet": 1,
+        "title": "Itseohjautuvuus",
+        "text": "Itseohjautuvuus kuvaa luottamusta omaan kykyyn saada asioita aikaan. Korkeat pisteet saavat uskovat, että heillä on älykkyys (maalaisjärki), draivi ja itsehillintä, joita tarvitaan menestyksen saavuttamiseen. Alhaiset pisteet saavat eivät koe olevansa tehokkaita, ja heillä voi olla tunne, etteivät he hallitse elämäänsä."
+      },
+      {
+        "facet": 2,
+        "title": "Järjestelmällisyys",
+        "text": "Henkilöt, joilla on korkeat pisteet järjestelmällisyydessä, ovat hyvin organisoituja. He haluavat elää rutiinien ja aikataulujen mukaan. He pitävät listoja ja tekevät suunnitelmia. Alhaiset pisteet saavat ovat yleensä epäorganisoituja ja hajallaan."
+      },
+      {
+        "facet": 3,
+        "title": "Velvollisuudentunto",
+        "text": "Tämä asteikko heijastaa henkilön velvollisuuden- ja vastuuntunnon voimakkuutta. Niillä, jotka saavat korkeat pisteet tällä asteikolla, on vahva moraalinen velvollisuudentunto. Alhaiset pisteet saavat kokevat sopimukset, säännöt ja määräykset liian rajoittavina. Heidät nähdään todennäköisesti epäluotettavina tai jopa vastuuttomina."
+      },
+      {
+        "facet": 4,
+        "title": "Saavutushakuisuus",
+        "text": "Yksilöt, jotka saavat korkeat pisteet tällä asteikolla, pyrkivät kovasti saavuttamaan erinomaisuutta. Heidän halunsa tulla tunnustetuksi menestyneinä pitää heidät polulla kohti heidän korkeita tavoitteitaan. Heillä on usein selkeä suunta elämässä, mutta erittäin korkeat pisteet voivat tarkoittaa liiallista yksimielisyyttä ja pakkomiellettä työhön. Alhaiset pisteet saavat tyytyvät selviytymään vähäisellä työllä, ja muut saattavat pitää heitä laiskoina."
+      },
+      {
+        "facet": 5,
+        "title": "Itsekuri",
+        "text": "Itsekuri – jota monet kutsuvat tahdonvoimaksi – viittaa kykyyn pysyä vaikeissa tai epämiellyttävissä tehtävissä, kunnes ne on suoritettu. Ihmiset, joilla on korkea itsekuri, pystyvät voittamaan vastustuksensa aloittaa tehtäviä ja pysymään polulla häiriötekijöistä huolimatta. Ne, joilla on alhainen itsekuri, vitkastelevat ja osoittavat huonoa loppuunsaattamista, usein epäonnistuen tehtävien suorittamisessa – jopa sellaisten tehtävien, jotka he haluavat kovasti suorittaa."
+      },
+      {
+        "facet": 6,
+        "title": "Harkitsevaisuus",
+        "text": "Harkitsevaisuus kuvaa taipumusta ajatella mahdollisuuksia ennen toimimista. Harkitsevaisuus-asteikon korkeat pisteet saavat ottavat aikansa tehdessään päätöksiä. Alhaiset pisteet saavat sanovat tai tekevät usein ensimmäisen mieleen tulevan asian pohtimatta vaihtoehtoja ja näiden vaihtoehtojen todennäköisiä seurauksia."
+      }
+    ],
+    "translated_by": "translated by Gemini"
+  },
+  {
+    "domain": "E",
+    "title": "Ekstroversio",
+    "shortDescription": "Ekstroversioalle on ominaista selvä osallistuminen ulkoiseen maailmaan.",
+    "description": "Ekstrovertit nauttivat ihmisten seurasta, ovat täynnä energiaa ja kokevat usein positiivisia tunteita. He ovat yleensä innostuneita, toimintaorientoituneita yksilöitä, jotka todennäköisesti sanovat \"Kyllä!\" tai \"Mennään!\" mahdollisuuksille kokea jännitystä. Ryhmissä he haluavat puhua, tuoda itsensä esiin ja vetää huomiota puoleensa. <br /><br /> Introverteiltä puuttuu ekstroverttien eloisuus, energia ja aktiivisuustaso. He ovat yleensä hiljaisia, hillittyjä, harkitsevia ja vetäytyneitä sosiaalisesta maailmasta. Heidän sosiaalisen osallistumisen puutetta ei tule tulkita ujonaisuudeksi tai masennukseksi; introvertti tarvitsee yksinkertaisesti vähemmän stimulaatiota kuin ekstrovertti ja viihtyy paremmin yksin. <br /><br /> Introvertin itsenäisyys ja varautuneisuus sekoitetaan joskus epäystävällisyyteen tai ylimielisyyteen. Todellisuudessa introvertti, joka saa korkeat pisteet miellyttävyyden osa-alueella, ei hakeudu muiden luo, mutta on varsin miellyttävä, kun häntä lähestytään.",
+    "results": [
+      {
+        "score": "low",
+        "text": "Pisteesi Ekstroversiossa ovat alhaiset, mikä osoittaa, että olet introvertti, varautunut ja hiljainen. Nautit yksinolosta ja yksinäisistä harrastuksista. Sosiaalinen elämäsi rajoittuu yleensä muutamaan läheiseen ystävään."
+      },
+      {
+        "score": "neutral",
+        "text": "Pisteesi Ekstroversiossa ovat keskimääräiset, mikä osoittaa, ettet ole vaatimaton erakko etkä puhelias seuranpitäjä. Nautit ajasta muiden kanssa, mutta myös ajasta yksin."
+      },
+      {
+        "score": "high",
+        "text": "Pisteesi Ekstroversiossa ovat korkeat, mikä osoittaa, että olet sosiaalinen, ulospäinsuuntautunut, energinen ja eloisa. Viihdyt mieluiten ihmisten seurassa suurimman osan ajasta."
+      }
+    ],
+    "facets": [
+      {
+        "facet": 1,
+        "title": "Ystävällisyys",
+        "text": "Ystävälliset ihmiset pitävät aidosti muista ihmisistä ja osoittavat avoimesti positiivisia tunteita muita kohtaan. He saavat ystäviä nopeasti ja heidän on helppo muodostaa läheisiä, intiimejä suhteita. Ystävällisyydessä alhaiset pisteet saavat eivät välttämättä ole kylmiä ja vihamielisiä, mutta he eivät hakeudu muiden luo ja heidät koetaan etäisiksi ja varautuneiksi."
+      },
+      {
+        "facet": 2,
+        "title": "Seuraan hakeutuvuus",
+        "text": "Seuraan hakeutuvat ihmiset kokevat muiden seuran miellyttävän stimuloivaksi ja palkitsevaksi. He nauttivat väkijoukkojen hulinasta. Alhaiset pisteet saavat tuntevat itsensä usein uupuneiksi suuriin väkijoukkoihin ja siksi välttelevät niitä aktiivisesti. He eivät välttämättä inhoa olla ihmisten seurassa toisinaan, mutta heidän tarpeensa yksityisyyteen ja omaan aikaan on paljon suurempi kuin korkeita pisteitä saavilla yksilöillä."
+      },
+      {
+        "facet": 3,
+        "title": "Itsevarmuus",
+        "text": "Itsevarmuudessa korkeat pisteet saavat haluavat puhua suunsa puhtaaksi, ottaa vastuun ja ohjata muiden toimintaa. He ovat yleensä ryhmien johtajia. Alhaiset pisteet saavat eivät yleensä puhu paljoa ja antavat muiden hallita ryhmän toimintaa."
+      },
+      {
+        "facet": 4,
+        "title": "Aktiivisuustaso",
+        "text": "Aktiiviset yksilöt elävät nopeatempoista ja kiireistä elämää. He liikkuvat nopeasti, energisesti ja reippaasti, ja he ovat mukana monissa toiminnoissa. Ihmiset, jotka saavat alhaiset pisteet tällä asteikolla, noudattavat hitaampaa ja rauhallisempaa, rentoa tahtia."
+      },
+      {
+        "facet": 5,
+        "title": "Jännityshakuisuus",
+        "text": "Tällä asteikolla korkeat pisteet saavat tylsistyvät helposti ilman korkeaa stimulaatiotasoa. He rakastavat kirkkaita valoja ja vilinää. He ottavat todennäköisesti riskejä ja etsivät jännitystä. Melu ja hulina uuvuttavat alhaiset pisteet saavia, ja he välttävät jännityksen etsimistä."
+      },
+      {
+        "facet": 6,
+        "title": "Iloisuus",
+        "text": "Tämä asteikko mittaa positiivista mielialaa ja tunteita, ei negatiivisia tunteita (jotka kuuluvat Neuroottisuus-osa-alueeseen). Henkilöt, jotka saavat korkeat pisteet tällä asteikolla, kokevat tyypillisesti monenlaisia positiivisia tunteita, kuten onnellisuutta, innostusta, optimismia ja iloa. Alhaiset pisteet saavat eivät ole yhtä taipuvaisia tällaiseen energiseen, korkeaan vireystilaan."
+      }
+    ],
+    "translated_by": "translated by Gemini"
+  },
+  {
+    "domain": "N",
+    "title": "Neuroottisuus",
+    "shortDescription": "Neuroottisuus viittaa taipumukseen kokea negatiivisia tunteita.",
+    "description": "Freud käytti alun perin termiä neuroosi kuvaamaan tilaa, jolle oli ominaista henkinen ahdistus, emotionaalinen kärsimys ja kyvyttömyys selviytyä tehokkaasti elämän normaaleista vaatimuksista. Hän ehdotti, että jokaisella on joitakin merkkejä neuroosista, mutta eroamme kärsimyksen asteessa ja ahdistuksen erityisissä oireissa. Nykyään neuroottisuus viittaa taipumukseen kokea negatiivisia tunteita. <br /><br /> Ne, jotka saavat korkeat pisteet Neuroottisuudessa, voivat kokea ensisijaisesti yhtä tiettyä negatiivista tunnetta, kuten ahdistusta, vihaa tai masennusta, mutta todennäköisesti kokevat useita näistä tunteista. <br /><br /> Ihmiset, joilla on korkea neuroottisuus, ovat emotionaalisesti reaktiivisia. He reagoivat emotionaalisesti tapahtumiin, jotka eivät vaikuttaisi useimpiin ihmisiin, ja heidän reaktionsa ovat yleensä normaalia voimakkaampia. He tulkitsevat tavallisia tilanteita todennäköisemmin uhkaaviksi ja pieniä turhautumisia toivottoman vaikeiksi. <br /><br /> Heidän negatiiviset emotionaaliset reaktionsa kestävät yleensä epätavallisen pitkään, mikä tarkoittaa, että he ovat usein huonolla tuulella. Nämä tunteiden säätelyn ongelmat voivat heikentää neuroottisen henkilön kykyä ajatella selkeästi, tehdä päätöksiä ja selviytyä tehokkaasti stressistä.",
+    "results": [
+      {
+        "score": "low",
+        "text": "Pisteesi Neuroottisuudessa ovat alhaiset, mikä osoittaa, että olet poikkeuksellisen rauhallinen, tyyni ja tyyni. Et reagoi voimakkailla tunteilla edes tilanteisiin, joita useimmat ihmiset kuvailisivat stressaaviksi."
+      },
+      {
+        "score": "neutral",
+        "text": "Pisteesi Neuroottisuudessa ovat keskimääräiset, mikä osoittaa, että emotionaalinen reaktiivisuutesi taso on tyypillinen koko väestölle. Stressaavat ja turhauttavat tilanteet ovat jonkin verran järkyttäviä sinulle, mutta pystyt yleensä pääsemään näiden tunteiden yli ja selviytymään näistä tilanteista."
+      },
+      {
+        "score": "high",
+        "text": "Pisteesi Neuroottisuudessa ovat korkeat, mikä osoittaa, että järkytyt helposti jopa sellaisista asioista, joita useimmat pitävät elämän normaaleina vaatimuksina. Ihmiset pitävät sinua herkkänä ja emotionaalisena."
+      }
+    ],
+    "facets": [
+      {
+        "facet": 1,
+        "title": "Ahdistuneisuus",
+        "text": "Ahdistuneiden yksilöiden aivojen \"taistele tai pakene\" -järjestelmä aktivoituu liian helposti ja liian usein. Siksi ihmiset, joilla on korkea ahdistuneisuus, tuntevat usein, että jotain vaarallista on tapahtumassa. He saattavat pelätä tiettyjä tilanteita tai olla vain yleisesti pelokkaita. He tuntevat olonsa jännittyneeksi, levottomaksi ja hermostuneeksi. Henkilöt, joilla on alhainen ahdistuneisuus, ovat yleensä rauhallisia ja pelottomia."
+      },
+      {
+        "facet": 2,
+        "title": "Vihaisuus",
+        "text": "Henkilöt, jotka saavat korkeat pisteet Vihaisuudessa, tuntevat raivoa, kun asiat eivät mene heidän haluamallaan tavalla. He ovat herkkiä reilulle kohtelulle ja tuntevat kaunaa ja katkeruutta kokiessaan tulleensa huijatuiksi. Tämä asteikko mittaa taipumusta tuntea vihaa; se, ilmaiseeko henkilö ärsytystä ja vihamielisyyttä, riippuu yksilön miellyttävyyden tasosta. Alhaiset pisteet saavat eivät vihastu usein tai helposti."
+      },
+      {
+        "facet": 3,
+        "title": "Masentuneisuus",
+        "text": "Tämä asteikko mittaa taipumusta tuntea surua, alakuloa ja lannistuneisuutta. Korkeat pisteet saavilta puuttuu energiaa ja heillä on vaikeuksia aloittaa toimintoja. Alhaiset pisteet saavat ovat yleensä vapaita näistä masentuneista tunteista."
+      },
+      {
+        "facet": 4,
+        "title": "Itsetietoisuus",
+        "text": "Itsetietoiset yksilöt ovat herkkiä sille, mitä muut heistä ajattelevat. Heidän huolensa hylkäämisestä ja pilkasta saa heidät tuntemaan olonsa ujoksi ja epämukavaksi muiden seurassa. He hämmentyvät helposti ja tuntevat usein häpeää. Heidän pelkonsa siitä, että muut kritisoivat tai pilkkaavat heitä, ovat liioiteltuja ja epärealistisia, mutta heidän kömpelyytensä ja epämukavuutensa voivat tehdä näistä peloista itseään toteuttavan ennustuksen. Sitä vastoin alhaiset pisteet saavat eivät kärsi virheellisestä vaikutelmasta, että kaikki tarkkailevat ja tuomitsevat heitä. He eivät tunne oloaan hermostuneeksi sosiaalisissa tilanteissa."
+      },
+      {
+        "facet": 5,
+        "title": "Kohtuuttomuus",
+        "text": "Kohtuuttomat yksilöt tuntevat voimakkaita mielitekoja ja impulsseja, joita heidän on vaikea vastustaa. Heillä on taipumus orientoitua lyhytaikaisiin nautintoihin ja palkintoihin pitkäaikaisten seurausten sijasta. Alhaiset pisteet saavat eivät koe voimakkaita, vastustamattomia mielitekoja eivätkä siksi koe houkutusta ylilyönteihin."
+      },
+      {
+        "facet": 6,
+        "title": "Haavoittuvuus",
+        "text": "Haavoittuvuudessa korkeat pisteet saavat kokevat paniikkia, hämmennystä ja avuttomuutta paineen tai stressin alaisena. Alhaiset pisteet saavat tuntevat olonsa hillitymmäksi, itsevarmemmaksi ja selkeämmin ajattelevaksi stressitilanteissa."
+      }
+    ],
+    "translated_by": "translated by Gemini"
+  },
+  {
+    "domain": "O",
+    "title": "Avoimuus kokemuksille",
+    "shortDescription": "Avoimuus kokemuksille kuvaa kognitiivisen tyylin ulottuvuutta, joka erottaa mielikuvitukselliset, luovat ihmiset maanläheisistä, perinteisistä ihmisistä.",
+    "description": "Avoimet ihmiset ovat älyllisesti uteliaita, arvostavat taidetta ja ovat herkkiä kauneudelle. He ovat taipuvaisia olemaan, verrattuna sulkeutuneisiin ihmisiin, tietoisempia tunteistaan. Heillä on taipumus ajatella ja toimia yksilöllisillä ja valtavirrasta poikkeavilla tavoilla. Älyköt saavat tyypillisesti korkeat pisteet avoimuudessa kokemuksille; siksi tätä tekijää on kutsuttu myös kulttuuriksi tai älykkyydeksi. <br /><br /> Silti älykkyyttä on luultavasti parasta pitää yhtenä avoimuuden osa-alueena. Avoimuus kokemuksille -pisteet liittyvät vain kohtuullisesti koulutusvuosiin ja standardien älykkyystestien pisteisiin. <br /><br /> Toinen avoimen kognitiivisen tyylin ominaisuus on kyky ajatella symboleilla ja abstraktioilla, jotka ovat kaukana konkreettisesta kokemuksesta. Yksilön erityisistä älyllisistä kyvyistä riippuen tämä symbolinen kognitio voi ilmetä matemaattisena, loogisena tai geometrisena ajatteluna, kielen taiteellisena ja metaforisena käyttönä, musiikin säveltämisenä tai esittämisenä tai jossakin monista visuaalisista tai esittävistä taiteista. <br /><br /> Ihmisillä, joilla on alhaiset pisteet avoimuudessa kokemuksille, on taipumus olla kapeat, tavalliset kiinnostuksen kohteet. He suosivat selkeää, suoraviivaista ja ilmeistä monimutkaisen, epäselvän ja hienovaraisen sijaan. He saattavat suhtautua taiteisiin ja tieteisiin epäluuloisesti pitäen näitä pyrkimyksiä vaikeaselkoisina tai hyödyttöminä. Sulkeutuneet ihmiset suosivat tuttua uutuuden sijaan; he ovat konservatiivisia ja vastustavat muutosta. <br /><br /> Psykologit, jotka ovat usein itse avoimia kokemuksille, esittävät avoimuuden usein terveempänä tai kypsempänä. Avoimet ja sulkeutuneet ajattelutyylit ovat kuitenkin hyödyllisiä eri ympäristöissä. Avoimen henkilön älyllinen tyyli voi palvella professoria hyvin, mutta tutkimus on osoittanut, että sulkeutunut ajattelu liittyy parempaan työsuoritukseen poliisityössä, myynnissä ja monissa palveluammateissa.",
+    "results": [
+      {
+        "score": "low",
+        "text": "Pisteesi Avoimuudessa kokemuksille ovat alhaiset, mikä osoittaa, että haluat ajatella selkein ja yksinkertaisin termein. Muut kuvailevat sinua maanläheiseksi, käytännölliseksi ja konservatiiviseksi."
+      },
+      {
+        "score": "neutral",
+        "text": "Pisteesi Avoimuudessa kokemuksille ovat keskimääräiset, mikä osoittaa, että nautit perinteistä, mutta olet valmis kokeilemaan uusia asioita. Ajattelusi ei ole yksinkertaista eikä monimutkaista. Muille näytät koulutetulta henkilöltä, mutta et älykölle."
+      },
+      {
+        "score": "high",
+        "text": "Pisteesi Avoimuudessa kokemuksille ovat korkeat, mikä osoittaa, että nautit uutuudesta, vaihtelusta ja muutoksesta. Olet utelias, mielikuvituksellinen ja luova."
+      }
+    ],
+    "facets": [
+      {
+        "facet": 1,
+        "title": "Mielikuvitus",
+        "text": "Mielikuvituksellisille yksilöille todellinen maailma on usein liian selkeä ja tavallinen. Tällä asteikolla korkeat pisteet saavat käyttävät fantasiaa luodakseen rikkaamman ja mielenkiintoisemman maailman. Alhaiset pisteet saavat orientoituvat enemmän faktoihin kuin fantasiaan."
+      },
+      {
+        "facet": 2,
+        "title": "Taiteellinen kiinnostus",
+        "text": "Tällä asteikolla korkeat pisteet saavat rakastavat kauneutta sekä taiteessa että luonnossa. He uppoutuvat helposti taiteellisiin ja luonnon tapahtumiin. He eivät välttämättä ole taiteellisesti koulutettuja tai lahjakkaita, vaikka monet ovatkin. Tämän asteikon määrittelevät piirteet ovat kiinnostus ja arvostus luonnollista ja keinotekoista kauneutta kohtaan. Alhaiset pisteet saavilta puuttuu esteettinen herkkyys ja kiinnostus taiteisiin."
+      },
+      {
+        "facet": 3,
+        "title": "Tunneherkkyys",
+        "text": "Henkilöillä, joilla on korkea tunneherkkyys, on hyvä pääsy omiin tunteisiinsa ja he ovat niistä tietoisia. Alhaiset pisteet saavat ovat vähemmän tietoisia tunteistaan eivätkä yleensä ilmaise tunteitaan avoimesti."
+      },
+      {
+        "facet": 4,
+        "title": "Seikkailunhalu",
+        "text": "Seikkailunhalussa korkeat pisteet saavat ovat innokkaita kokeilemaan uusia asioita, matkustamaan vieraisiin maihin ja kokemaan erilaisia asioita. He pitävät tuttuutta ja rutiineja tylsinä ja valitsevat uuden kotiinpaluureitin vain siksi, että se on erilainen. Alhaiset pisteet saavat tuntevat olonsa epämukavaksi muutoksen edessä ja suosivat tuttuja rutiineja."
+      },
+      {
+        "facet": 5,
+        "title": "Älyllisyys",
+        "text": "Älyllisyys ja taiteelliset kiinnostuksen kohteet ovat avoimuuden kaksi tärkeintä keskeistä puolta. Älyllisyydessä korkeat pisteet saavat rakastavat leikkiä ideoilla. He ovat avoimia uusille ja epätavallisille ideoille ja nauttivat älyllisistä keskusteluista. He nauttivat arvoituksista, palapeleistä ja aivopähkinöistä. Älyllisyydessä alhaiset pisteet saavat käsittelevät mieluummin ihmisiä tai asioita kuin ideoita. He pitävät älyllisiä harjoituksia ajanhukkana. Älyllisyyttä ei tule rinnastaa älykkyyteen. Älyllisyys on älyllinen tyyli, ei älyllinen kyky, vaikka älyllisyydessä korkeat pisteet saavat saavatkin hieman korkeampia pisteitä standardoiduissa älykkyystesteissä."
+      },
+      {
+        "facet": 6,
+        "title": "Liberaalisuus",
+        "text": "Psykologinen liberaalisuus viittaa valmiuteen haastaa auktoriteetteja, sovinnaisuuksia ja perinteisiä arvoja. Äärimmäisessä muodossaan psykologinen liberaalisuus voi edustaa jopa suoraa vihamielisyyttä sääntöjä kohtaan, myötätuntoa lainrikkojia kohtaan ja mieltymystä epäselvyyteen, kaaokseen ja epäjärjestykseen. Psykologiset konservatiivit suosivat perinteiden noudattamisen tuomaa turvallisuutta ja vakautta. Psykologinen liberaalisuus ja konservatiivisuus eivät ole identtisiä poliittisen katsomuksen kanssa, mutta ne varmasti kallistavat yksilöitä tiettyjen poliittisten puolueiden suuntaan."
+      }
+    ],
+    "translated_by": "translated by Gemini"
+  }
+]

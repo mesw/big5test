@@ -49,6 +49,7 @@ qt_add_qml_module(appBig5Wasm
         data/choices.json
         data/results.json
         data/languages.json
+        data/ui_translations.json
 )
 
 target_link_libraries(appBig5Wasm

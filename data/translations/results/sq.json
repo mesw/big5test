@@ -1,0 +1,267 @@
+[
+  {
+    "domain": "A",
+    "title": "Mirësia",
+    "shortDescription": "Mirësia reflekton dallimet individuale në shqetësimin për bashkëpunim dhe harmoni sociale. Individët e mirë vlerësojnë marrëdhëniet e mira me të tjerët.",
+    "description": "Prandaj, ata janë të vëmendshëm, miqësorë, bujarë, ndihmues dhe të gatshëm për të bërë kompromise me interesat e tyre për hir të të tjerëve. Njerëzit e mirë gjithashtu kanë një pamje optimiste të natyrës njerëzore. Ata besojnë se njerëzit janë në thelb të ndershëm, të denjë dhe të besueshëm. <br /><br /> Individët jo të mirë vënë interesin vetiak mbi marrëdhëniet e mira me të tjerët. Ata në përgjithësi janë të pashqetësuar për mirëqenien e të tjerëve dhe prandaj nuk kanë gjasë të bëjnë përpjekje për të tjerët. Ndonjëherë skepticizmi i tyre për motivet e të tjerëve i bën ata të jenë të dyshimtë, jomiqësorë dhe jokonformistë. <br /><br /> Mirësia është qartësisht e dobishme për të arritur dhe ruajtur popullaritetin. Njerëzit e mirë pëlqehen më shumë se njerëzit jo të mirë. Nga ana tjetër, mirësia nuk është e dobishme në situata që kërkojnë vendime të ashpra ose objektivisht absolute. Njerëzit jo të mirë mund të bëhen shkencëtarë, kritikë ose ushtarë të shkëlqyer.",
+    "results": [
+      {
+        "score": "low",
+        "text": "Rezultati juaj për Mirësinë është i ulët, duke treguar më pak shqetësim për nevojat e të tjerëve sesa për tuajat. Njerëzit ju shohin si të ashpër, kritikë dhe të pakompromis."
+      },
+      {
+        "score": "neutral",
+        "text": "Niveli juaj i Mirësisë është mesatar, duke treguar njëfarë shqetësimi për nevojat e të tjerëve, por, në përgjithësi, mungesë vullneti për të sakrifikuar veten për të tjerët."
+      },
+      {
+        "score": "high",
+        "text": "Niveli juaj i lartë i Mirësisë tregon një interes të fortë për nevojat dhe mirëqenien e të tjerëve. Ju jeni i këndshëm, simpatik dhe bashkëpunues."
+      }
+    ],
+    "facets": [
+      {
+        "facet": 1,
+        "title": "Besimi",
+        "text": "Një person me besim të lartë supozon se shumica e njerëzve janë të drejtë, të ndershëm dhe kanë qëllime të mira. Personat me besim të ulët i shohin të tjerët si egoistë, tinëzarë dhe potencialisht të rrezikshëm."
+      },
+      {
+        "facet": 2,
+        "title": "Moraliteti",
+        "text": "Ata që marrin pikë të larta në këtë shkallë nuk shohin nevojë për pretendime ose manipulime kur kanë të bëjnë me të tjerët dhe prandaj janë të hapur, të drejtpërdrejtë dhe të sinqertë. Ata që marrin pikë të ulëta besojnë se njëfarë mashtrimi në marrëdhëniet shoqërore është i nevojshëm. Njerëzit e kanë relativisht të lehtë të lidhen me ata që marrin pikë të larta dhe janë të drejtpërdrejtë. Në përgjithësi, ata e kanë më të vështirë të lidhen me ata që nuk janë të drejtpërdrejtë dhe marrin pikë të ulëta. Duhet bërë e qartë se ata që marrin pikë të ulëta nuk janë pa parime apo të pamoralshëm; ata thjesht janë më të vëmendshëm dhe më pak të gatshëm të zbulojnë hapur të vërtetën e plotë."
+      },
+      {
+        "facet": 3,
+        "title": "Altruizmi",
+        "text": "Njerëzit altruistë e shohin ndihmën ndaj të tjerëve si vërtet shpërblyese. Si rrjedhojë, ata në përgjithësi janë të gatshëm të ndihmojnë ata që kanë nevojë. Njerëzit altruistë shohin se të bërit gjëra për të tjerët është një formë e vetëpërmbushjes dhe jo vetësakrifikimit. Ata që marrin pikë të ulëta në këtë shkallë nuk e pëlqejnë veçanërisht të ndihmojnë ata që kanë nevojë. Kërkesat për ndihmë u duken si një barrë dhe jo si një mundësi për vetëpërmbushje."
+      },
+      {
+        "facet": 4,
+        "title": "Bashkëpunimi",
+        "text": "Individerët që marrin pikë të larta në këtë shkallë nuk i pëlqejnë konfrontimet. Ata janë krejtësisht të gatshëm për të bërë kompromise ose për të mohuar nevojat e tyre në mënyrë që të shkojnë mirë me të tjerët. Ata që marrin pikë të ulëta kanë më shumë gjasë të frikësojnë të tjerët për të arritur qëllimin e tyre."
+      },
+      {
+        "facet": 5,
+        "title": "Modestia",
+        "text": "Ata që marrin pikë të larta në këtë shkallë nuk pëlqejnë të pretendojnë se janë më të mirë se të tjerët. Në disa raste ky qëndrim mund të rrjedhë nga vetëbesimi ose vetëvlerësimi i ulët. Megjithatë, disa njerëz me vetëvlerësim të lartë e shohin mungesën e modestisë si të papërshtatshme. Ata që janë të gatshëm ta përshkruajnë veten si superiorë priren të shihen si arrogantë dhe të pakëndshëm nga të tjerët."
+      },
+      {
+        "facet": 6,
+        "title": "Simpatia",
+        "text": "Njerëzit që marrin pikë të larta në këtë shkallë janë të butë dhe të dhembshur. Ata ndjejnë dhimbjen e të tjerëve dhe preken lehtë nga mëshira. Ata që marrin pikë të ulëta nuk preken fort nga vuajtjet njerëzore. Ata krenohen me bërjen e gjykimeve objektive të bazuara në arsye. Ata janë më të shqetësuar për të vërtetën dhe drejtësinë e paanshme sesa për mëshirën."
+      }
+    ],
+    "translated_by": "translated by Gemini"
+  },
+  {
+    "domain": "C",
+    "title": "Ndërgjegjshmëria",
+    "shortDescription": "Ndërgjegjshmëria ka të bëjë me mënyrën në të cilën ne kontrollojmë, rregullojmë dhe drejtojmë impulset tona.",
+    "description": "Impulset nuk janë në thelb të këqija; herë pas here kufizimet kohore kërkojnë një vendim të shpejtë dhe veprimi sipas impulsit tonë të parë mund të jetë një përgjigje efektive. Gjithashtu, në kohë loje dhe jo pune, veprimi spontan dhe impulsiv mund të jetë argëtues. Individët impulsivë mund të shihen nga të tjerët si njerëz interesantë, argëtues për të qenë me ta dhe origjinalë. <br /><br /> Megjithatë, veprimi sipas impulsit mund të çojë në telashe në disa mënyra. Disa impulse janë antisociale. Veprimet antisociale të pakontrolluara jo vetëm që dëmtojnë anëtarët e tjerë të shoqërisë, por gjithashtu mund të rezultojnë në ndëshkim ndaj autorit të këtyre veprimeve impulsive. Një problem tjetër me veprimet impulsive është se ato shpesh prodhojnë shpërblime të menjëhershme, por pasoja të padëshirueshme afatgjata. Shembujt përfshijnë shoqërimin e tepërt që çon në pushimin nga puna, hedhjen e një fyerjeje që shkakton ndarjen e një marrëdhënieje të rëndësishme, ose përdorimin e drogave që sjellin kënaqësi por që përfundimisht shkatërrojnë shëndetin. <br /><br /> Sjellja impulsive, edhe kur nuk është seriozisht shkatërruese, pakëson efektivitetin e një personi në mënyra të rëndësishme. Veprimi impulsiv nuk lejon shqyrtimin e rrugëve alternative të veprimit, disa prej të cilave do të kishin qenë më të mençura se zgjedhja impulsive. Impulsiviteti gjithashtu i shpërqendron njerëzit gjatë projekteve që kërkojnë sekuenca të organizuara hapash ose fazash. Arritjet e një personi impulsiv janë prandaj të vogla, të shpërndara dhe jokonsistente. <br /><br /> Një shenjë e inteligjencës, ajo që potencialisht i ndan qeniet njerëzore nga format e mëparshme të jetës, është aftësia për të menduar për pasojat e ardhshme përpara se të veprohet sipas një impulsi. Aktiviteti inteligjent përfshin shqyrtimin e qëllimeve afatgjata, organizimin dhe planifikimin e rrugëve drejt këtyre qëllimeve, dhe këmbënguljen drejt qëllimeve të veta përballë impulseve jetëshkurtra në të kundërt. Ideja se inteligjenca përfshin kontrollin e impulsit kapet bukur nga termi maturi, një etiketë alternative për domenin e Ndërgjegjshmërisë. Matur do të thotë i mençur dhe i kujdesshëm. <br /><br/> Personat që marrin pikë të larta në shkallën e Ndërgjegjshmërisë, në fakt, perceptohen nga të tjerët si inteligjentë. Përfitimet e ndërgjegjshmërisë së lartë janë të dukshme. Individët e ndërgjegjshëm shmangin telashet dhe arrijnë nivele të larta suksesi përmes planifikimit me qëllim dhe këmbënguljes. Ata gjithashtu vlerësohen pozitivisht nga të tjerët si inteligjentë dhe të besueshëm. Në anën negative, ata mund të jenë perfeksionistë kompulsivë dhe të fiksuar pas punës. Për më tepër, individët jashtëzakonisht të ndërgjegjshëm mund të konsiderohen si të mërzitshëm. <br /><br /> Njerëzit jo të ndërgjegjshëm mund të kritikohen për pabesueshmërinë e tyre, mungesën e ambicies dhe dështimin për të qëndruar brenda kornizave, por ata do të përjetojnë shumë kënaqësi jetëshkurtra dhe nuk do të quhen kurrë të mërzitshëm.",
+    "results": [
+      {
+        "score": "low",
+        "text": "Rezultati juaj për Ndërgjegjshmërinë është i ulët, duke treguar se ju pëlqen të jetoni për momentin dhe të bëni atë që ju bën të ndiheni mirë tani. Puna juaj tenton të jetë e pakujdesshme dhe e paorganizuar."
+      },
+      {
+        "score": "neutral",
+        "text": "Rezultati juaj për Ndërgjegjshmërinë është mesatar. Kjo do të thotë se jeni mjaft i besueshëm, i organizuar dhe i vetëkontrolluar."
+      },
+      {
+        "score": "high",
+        "text": "Rezultati juaj për Ndërgjegjshmërinë është i lartë. Kjo do të thotë se ju vendosni qëllime të qarta dhe i ndiqni ato me vendosmëri. Njerëzit ju konsiderojnë të besueshëm dhe punëtor."
+      }
+    ],
+    "facets": [
+      {
+        "facet": 1,
+        "title": "Vetë-efikasiteti",
+        "text": "Vetë-efikasiteti përshkruan besimin në aftësinë e dikujt për të përmbushur gjërat. Ata që marrin pikë të larta besojnë se kanë inteligjencën (arsyen e shëndoshë), shtysën dhe vetëkontrollin e nevojshëm për arritjen e suksesit. Ata që marrin pikë të ulëta nuk ndihen efektivë dhe mund të kenë ndjenjën se nuk kanë kontroll mbi jetën e tyre."
+      },
+      {
+        "facet": 2,
+        "title": "Rregullsia",
+        "text": "Personat me pikë të larta në rregullsi janë mirë të organizuar. Atyre u pëlqen të jetojnë sipas rutinave dhe orareve. Ata mbajnë lista dhe bëjnë plane. Ata që marrin pikë të ulëta tentojnë të jenë të paorganizuar dhe të shpërndarë."
+      },
+      {
+        "facet": 3,
+        "title": "Ndjenja e Detyrës",
+        "text": "Kjo shkallë reflekton forcën e ndjenjës së detyrës dhe obligimit të një personi. Ata që marrin pikë të larta në këtë shkallë kanë një ndjenjë të fortë të obligimit moral. Ata që marrin pikë të ulëta i shohin kontratat, rregullat dhe rregulloret si shumë kufizuese. Ata kanë gjasë të shihen si të pabesueshëm apo edhe të papërgjegjshëm."
+      },
+      {
+        "facet": 4,
+        "title": "Përpjekja për Arritje",
+        "text": "Individët që marrin pikë të larta në këtë shkallë përpiqen fort për të arritur përsosmërinë. Shtysa e tyre për t'u njohur si të suksesshëm i mban ata në rrugën e duhur drejt qëllimeve të tyre të larta. Ata shpesh kanë një ndjenjë të fortë drejtimi në jetë, por pikët jashtëzakonisht të larta mund t'i bëjnë ata shumë mendjengushtë dhe të fiksuar pas punës. Ata që marrin pikë të ulëta janë të kënaqur të mjaftohen me një sasi minimale pune dhe mund të shihen nga të tjerët si dembelë."
+      },
+      {
+        "facet": 5,
+        "title": "Vetë-disiplina",
+        "text": "Vetë-disiplina – ajo që shumë njerëz e quajnë fuqi të vullnetit – i referohet aftësisë për të këmbëngulur në detyra të vështira ose të pakëndshme derisa ato të përfundohen. Njerëzit që zotërojnë vetë-disiplinë të lartë janë në gjendje të tejkalojnë hezitimin për të filluar detyrat dhe të qëndrojnë në rrugën e duhur pavarësisht shpërqendrimeve. Ata me vetë-disiplinë të ulët zvarritin gjërat dhe tregojnë ndjekje të dobët, shpesh duke dështuar në përfundimin e detyrave – madje edhe detyrave që duan shumë t'i përfundojnë."
+      },
+      {
+        "facet": 6,
+        "title": "Kujdesia",
+        "text": "Kujdesia përshkruan prirjen për të menduar rreth mundësive përpara se të veprohet. Ata që marrin pikë të larta në shkallën e Kujdesisë marrin kohën e tyre kur marrin vendime. Ata që marrin pikë të ulëta shpesh thonë ose bëjnë gjënë e parë që u vjen në mendje pa shqyrtuar alternativat dhe pasojat e mundshme të atyre alternativave."
+      }
+    ],
+    "translated_by": "translated by Gemini"
+  },
+  {
+    "domain": "E",
+    "title": "Ektraversioni",
+    "shortDescription": "Ektraversioni karakterizohet nga angazhimi i theksuar me botën e jashtme.",
+    "description": "Ekstravertët pëlqejnë të jenë me njerëz, janë plot energji dhe shpesh përjetojnë emocione pozitive. Ata priren të jenë individë entuziastë, të orientuar drejt veprimit, të cilët kanë gjasë të thonë \"Po!\" ose \"Le të shkojmë!\" mundësive për eksitim. Në grupe atyre u pëlqen të flasin, të pohojnë veten dhe të tërheqin vëmendjen te vetja. <br /><br /> Introvertëve u mungon gëzimi, energjia dhe nivelet e aktivitetit të ekstravertëve. Ata priren të jenë të qetë, të matur dhe të shkëputur nga bota shoqërore. Mungesa e përfshirjes së tyre shoqërore nuk duhet të interpretohet si turp apo depresion; introverit thjesht ka nevojë për më pak stimulim sesa një ekstravert dhe preferon të jetë vetëm. <br /><br /> Pavarësia dhe përmbajtja e introvertit ndonjëherë ngatërrohet me jomiqësinë ose arrogancën. Në realitet, një introvert që merr pikë të larta në dimensionin e mirësisë nuk do t'i kërkojë të tjerët, por do të jetë mjaft i këndshëm kur t'i afrohen.",
+    "results": [
+      {
+        "score": "low",
+        "text": "Rezultati juaj për Ekstraversionin është i ulët, duke treguar se jeni introvert, i rezervuar dhe i qetë. Ju shijoni vetminë dhe aktivitetet e vetmuara. Shoqërimi juaj tenton të jetë i kufizuar në disa miq të ngushtë."
+      },
+      {
+        "score": "neutral",
+        "text": "Rezultati juaj për Ekstraversionin është mesatar, duke treguar se nuk jeni as një i vetmuar i heshtur dhe as një llafazan i qeshur. Ju shijoni kohën me të tjerët, por edhe kohën vetëm."
+      },
+      {
+        "score": "high",
+        "text": "Rezultati juaj për Ekstraversionin është i lartë, duke treguar se jeni i shoqërueshëm, i hapur, energjik dhe i gjallë. Ju preferoni të jeni rreth njerëzve shumicën e kohës."
+      }
+    ],
+    "facets": [
+      {
+        "facet": 1,
+        "title": "Miqësia",
+        "text": "Njerëzit miqësorë i pëlqejnë vërtet njerëzit e tjerë dhe shfaqin hapur ndjenja pozitive ndaj të tjerëve. Ata zënë miq shpejt dhe e kanë të lehtë të formojnë marrëdhënie të ngushta e intime. Ata që marrin pikë të ulëta në Miqësi nuk janë domosdoshmërisht të ftohtë dhe armiqësorë, por ata nuk u afrohen të tjerëve dhe perceptohen si të largët dhe të rezervuar."
+      },
+      {
+        "facet": 2,
+        "title": "Shoqërueshmëria",
+        "text": "Njerëzit shoqërueshëm e shohin shoqërinë e të tjerëve si stimuluese dhe shpërblyese. Ata shijojnë emocionet e turmave. Ata që marrin pikë të ulëta priren të ndihen të mbingarkuar nga turmat e mëdha dhe prandaj i shmangen ato në mënyrë aktive. Ata nuk e pëlqejnë domosdoshmërisht të qenit me njerëz ndonjëherë, por nevoja e tyre për privatësi dhe kohë për veten është shumë më e madhe sesa për individët që marrin pikë të larta në këtë shkallë."
+      },
+      {
+        "facet": 3,
+        "title": "Asertiviteti",
+        "text": "Ata që marrin pikë të larta në Asertivitet pëlqejnë të flasin hapur, të marrin drejtimin dhe të udhëheqin aktivitetet e të tjerëve. Ata priren të jenë udhëheqës në grupe. Ata që marrin pikë të ulëta tentojnë të mos flasin shumë dhe t'i lënë të tjerët të kontrollojnë aktivitetet e grupeve."
+      },
+      {
+        "facet": 4,
+        "title": "Niveli i Aktivitetit",
+        "text": "Individët aktivë bëjnë jetë me ritëm të shpejtë dhe të zënë. Ata lëvizin shpejt, energjikisht dhe fuqishëm, dhe janë të përfshirë në shumë aktivitete. Njerëzit që marrin pikë të ulëta në këtë shkallë ndjekin një ritëm më të ngadaltë, më të qetë dhe të relaksuar."
+      },
+      {
+        "facet": 5,
+        "title": "Kërkimi i Eksitimit",
+        "text": "Ata që marrin pikë të larta në këtë shkallë mërziten lehtë pa nivele të larta stimulimi. Ata i duan dritat e forta dhe rrëmujën. Ata kanë gjasë të marrin rreziqe dhe të kërkojnë emocione të forta. Ata që marrin pikë të ulëta mbingarkohen nga zhurma dhe rrëmuja dhe janë kundër kërkimit të emocioneve të forta."
+      },
+      {
+        "facet": 6,
+        "title": "Gezueshmeria",
+        "text": "Kjo shkallë mat gjendjen shpirtërore dhe ndjenjat pozitive, jo emocionet negative (të cilat janë pjesë e domenit të Neuroticizmit). Personat që marrin pikë të larta në këtë shkallë zakonisht përjetojnë një sërë ndjenjash pozitive, duke përfshirë lumturinë, entuziazmin, optimizmin dhe gëzimin. Ata që marrin pikë të ulëta nuk janë aq të prirur ndaj një shpirti të tillë energjik e të lartë."
+      }
+    ],
+    "translated_by": "translated by Gemini"
+  },
+  {
+    "domain": "N",
+    "title": "Neuroticizmi",
+    "shortDescription": "Neuroticizmi i referohet prirjes për të përjetuar ndjenja negative.",
+    "description": "Frojdi fillimisht përdori termin neurozë për të përshkruar një gjendje të karakterizuar nga shqetësimi mendor, vuajtja emocionale dhe pamundësia për të përballuar në mënyrë efektive kërkesat normale të jetës. Ai sugjeroi se gjithsecili shfaq disa shenja të neurozës, por që ne ndryshojmë në shkallën e vuajtjes sonë dhe simptomat tona specifike të shqetësimit. Sot neuroticizmi i referohet prirjes për të përjetuar ndjenja negative. <br /><br /> Ata që marrin pikë të larta në Neuroticizëm mund të përjetojnë kryesisht një ndjenjë negative specifike si ankthi, zemërimi ose depresioni, por ka gjasë të përjetojnë disa nga këto emocione. <br /><br /> Njerëzit me neuroticizëm të lartë janë emocionalisht reaktivë. Ata reagojnë emocionalisht ndaj ngjarjeve që nuk do të preknin shumicën e njerëzve, dhe reagimet e tyre priren të jenë më intensive se normalja. Ata kanë më shumë gjasë t'i interpretojnë situatat e zakonshme si kërcënuese dhe frustrimet e vogla si dëshpërimisht të vështira. <br /><br /> Reagimet e tyre emocionale negative tentojnë të vazhdojnë për periudha jashtëzakonisht të gjata kohore, që do të thotë se ata shpesh janë në humor të keq. Këto probleme në rregullimin emocional mund të pakësojnë aftësinë e një neurotiku për të menduar qartë, për të marrë vendime dhe për të përballuar në mënyrë efektive stresin.",
+    "results": [
+      {
+        "score": "low",
+        "text": "Rezultati juaj për Neuroticizmin është i ulët, duke treguar se jeni jashtëzakonisht i qetë, i përmbajtur dhe i palëkundur. Ju nuk reagoni me emocione intensive, madje as në situata që shumica e njerëzve do t'i përshkruanin si stresuese."
+      },
+      {
+        "score": "neutral",
+        "text": "Rezultati juaj për Neuroticizmin është mesatar, duke treguar se niveli juaj i reaktivitetit emocional është tipik për popullsinë e përgjithshme. Situatat stresuese dhe frustruese janë disi shqetësuese për ju, por ju jeni në gjendje t'i kaloni këto ndjenja dhe t'i përballoni këto situata."
+      },
+      {
+        "score": "high",
+        "text": "Rezultati juaj për Neuroticizmin është i lartë, duke treguar se mërziteni lehtë, madje edhe nga ato që shumica e njerëzve i konsiderojnë si kërkesa normale të jetës. Njerëzit ju konsiderojnë të ndjeshëm dhe emocional."
+      }
+    ],
+    "facets": [
+      {
+        "facet": 1,
+        "title": "Ankthi",
+        "text": "Sistemi \"lufto ose ik\" i trurit të individëve me ankth angazhohet shumë lehtë dhe shumë shpesh. Prandaj, njerëzit me ankth të lartë shpesh ndihen sikur diçka e rrezikshme do të ndodhë. Ata mund të kenë frikë nga situata specifike ose të jenë thjesht përgjithësisht të frikësuar. Ata ndihen të tensionuar dhe nervozë. Personat me ankth të ulët janë në përgjithësi të qetë dhe të patrembur."
+      },
+      {
+        "facet": 2,
+        "title": "Zemerimi",
+        "text": "Personat që marrin pikë të larta në Zemërim ndihen të tërbuar kur gjërat nuk shkojnë sipas dëshirës së tyre. Ata janë të ndjeshëm ndaj trajtimit të drejtë dhe ndihen të indinjuar dhe të hidhëruar kur ndiejnë se po mashtrohen. Kjo shkallë mat prirjen për t'u ndier i zemëruar; nëse personi e shpreh apo jo acarimin dhe armiqësinë varet nga niveli i individit në Mirësi. Ata që marrin pikë të ulëta nuk zemërohen shpesh ose lehtë."
+      },
+      {
+        "facet": 3,
+        "title": "Depresioni",
+        "text": "Kjo shkallë mat prirjen për t'u ndier i trishtuar, i vrarë shpirtërisht dhe i dekurajuar. Ata që marrin pikë të larta kanë mungesë energjie dhe kanë vështirësi në fillimin e aktiviteteve. Ata që marrin pikë të ulëta priren të jenë të lirë nga këto ndjenja depresive."
+      },
+      {
+        "facet": 4,
+        "title": "Vetë-dijësimi",
+        "text": "Individët e vetë-dijshëm janë të ndjeshëm ndaj asaj që të tjerët mendojnë për ta. Shqetësimi i tyre për refuzimin dhe talljen i bën ata të ndihen të turpshëm dhe jo rehat pranë të tjerëve. Ata turpërohen lehtë. Frika e tyre se të tjerët do t'i kritikojnë ose do të tallen me ta është e ekzagjeruar dhe jorealiste, por sikleti i tyre mund t'i bëjë këto frikëra një profeci vetëpërmbushëse. Ata që marrin pikë të ulëta, në të kundërt, nuk vuajnë nga përshtypja e gabuar se të gjithë po i vëzhgojnë dhe po i gjykojnë. Ata nuk ndihen nervozë në situata shoqërore."
+      },
+      {
+        "facet": 5,
+        "title": "Mungesa e Vetëpërmbajtjes",
+        "text": "Individët me mungesë vetëpërmbajtjeje ndiejnë dëshira dhe impulse të forta që e kanë të vështirë t'u rezistojnë. Ata priren të jenë të orientuar drejt kënaqësive dhe shpërblimeve afatshkurtra sesa pasojave afatgjata. Ata që marrin pikë të ulëta nuk përjetojnë dëshira të forta e të papërmbajtshme dhe si rrjedhojë nuk e gjejnë veten të tunduar për të tepruar."
+      },
+      {
+        "facet": 6,
+        "title": "Vulnerabiliteti",
+        "text": "Ata që marrin pikë të larta në Vulnerabilitet përjetojnë panik, konfuzion dhe pafuqi kur janë nën presion ose stres. Ata që marrin pikë të ulëta ndihen më të sigurt dhe mendojnë më qartë kur janë nën stres."
+      }
+    ],
+    "translated_by": "translated by Gemini"
+  },
+  {
+    "domain": "O",
+    "title": "Hapja ndaj Përvojës",
+    "shortDescription": "Hapja ndaj Përvojës përshkruan një dimension të stilit kognitiv që dallon njerëzit imagjinativë dhe kreativë nga njerëzit praktikë dhe konvencionalë.",
+    "description": "Njerëzit e hapur janë intelektualisht kuriozë, vlerësues të artit dhe të ndjeshëm ndaj bukurisë. Ata priren të jenë, krahasuar me njerëzit e mbyllur, më të vetëdijshëm për ndjenjat e tyre. Ata priren të mendojnë dhe veprojnë në mënyra individualiste dhe jokonformiste. Intelektualët zakonisht marrin pikë të larta në Hapjen ndaj Përvojës; si rrjedhojë, ky faktor është quajtur gjithashtu Kulturë ose Intelekt. <br /><br /> Megjithatë, Intelekti ndoshta shihet më mirë si një aspekt i hapjes ndaj përvojës. Rezultatet në Hapjen ndaj Përvojës janë vetëm mesatarisht të lidhura me vitet e arsimimit dhe rezultatet në testet standarde të inteligjencës. <br /><br /> Një karakteristikë tjetër e stilit kognitiv të hapur është lehtësia për të menduar në simbole dhe abstraksione shumë larg përvojës konkrete. Varësisht nga aftësitë specifike intelektuale të individit, ky kognicion simbolik mund të marrë formën e mendimit matematik, logjik ose gjeometrik, përdorimit artistik dhe metaforik të gjuhës, kompozimit ose interpretimit muzikor, ose njërës prej shumë arteve vizuale apo interpretuese. <br /><br /> Njerëzit me pikë të ulëta në hapjen ndaj përvojës priren të kenë interesa të ngushta dhe të zakonshme. Ata preferojnë gjërat e thjeshta, të drejtpërdrejta dhe të dukshme mbi ato komplekse, të paqarta dhe delikate. Ata mund t'i shohin artet dhe shkencat me dyshim, duke i konsideruar këto përpjekje si të vështira ose pa përdorim praktik. Njerëzit e mbyllur preferojnë atë që është e njohur mbi novacionin; ata janë konservatorë dhe i rezistojnë ndryshimit. <br /><br /> Hapja shpesh paraqitet si më e shëndetshme ose më e pjekur nga psikologët, të cilët shpesh janë vetë të hapur ndaj përvojës. Sidoqoftë, stilet e hapura dhe të mbyllura të të menduarit janë të dobishme në mjedise të ndryshme. Stili intelektual i personit të hapur mund t'i shërbejë mirë një profesori, por kërkimet kanë treguar se mendimi i mbyllur lidhet me performancë superiore në punë në punën e policisë, shitjet dhe një sërë profesionesh shërbimi.",
+    "results": [
+      {
+        "score": "low",
+        "text": "Rezultati juaj për Hapjen ndaj Përvojës është i ulët, duke treguar se ju pëlqen të mendoni në terma të thjeshtë. Të tjerët ju përshkruajnë si njeri praktik dhe konservator."
+      },
+      {
+        "score": "neutral",
+        "text": "Rezultati juaj për Hapjen ndaj Përvojës është mesatar, duke treguar se ju pëlqen tradita, por jeni i gatshëm të provoni gjëra të reja. Mendimi juaj nuk është as i thjeshtë, as kompleks. Për të tjerët ju dukeni si një person i arsimuar mirë, por jo një intelektual."
+      },
+      {
+        "score": "high",
+        "text": "Rezultati juaj për Hapjen ndaj Përvojës është i lartë, duke treguar se ju pëlqejnë novacionet, shumëllojshmëria dhe ndryshimi. Ju jeni kurioz, imagjinativ dhe kreativ."
+      }
+    ],
+    "facets": [
+      {
+        "facet": 1,
+        "title": "Imagjinata",
+        "text": "Për individët imagjinativë, bota reale është shpesh shumë e thjeshtë dhe e zakonshme. Ata që marrin pikë të larta në këtë shkallë përdorin fantazinë si një mënyrë për të krijuar një botë më të pasur dhe më interesante. Ata që marrin pikë të ulëta në këtë shkallë janë më shumë të orientuar drejt fakteve sesa fantazisë."
+      },
+      {
+        "facet": 2,
+        "title": "Interesat Artistike",
+        "text": "Ata që marrin pikë të larta në këtë shkallë e duan bukurinë, si në art ashtu edhe në natyrë. Ata përfshihen dhe absorbohen lehtësisht në ngjarjet artistike dhe natyrore. Ata nuk janë domosdoshmërisht të trajnuar apo të talentuar artistikisht, megjithëse shumë prej tyre do të jenë. Karakteristikat përcaktuese të kësaj shkalle janë interesi dhe vlerësimi i bukurisë natyrore dhe artificiale. Ata që marrin pikë të ulëta kanë mungesë të ndjeshmërisë estetike dhe interesit për artet."
+      },
+      {
+        "facet": 3,
+        "title": "Emocionaliteti",
+        "text": "Personat me Emocionalitet të lartë kanë qasje të mirë dhe vetëdije për ndjenjat e tyre. Ata që marrin pikë të ulëta janë më pak të vetëdijshëm për ndjenjat e tyre dhe priren të mos i shprehin hapur emocionet e tyre."
+      },
+      {
+        "facet": 4,
+        "title": "Aventurizmi",
+        "text": "Ata që marrin pikë të larta në aventurizëm janë të etur për të provuar aktivitete të reja, për të udhëtuar në vende të huaja dhe për të përjetuar gjëra të ndryshme. Ata e shohin rutinën si të mërzitshme dhe do të marrin një rrugë të re për në shtëpi vetëm sepse është ndryshe. Ata që marrin pikë të ulëta priren të ndihen jo rehat me ndryshimin dhe preferojnë rutinat e njohura."
+      },
+      {
+        "facet": 5,
+        "title": "Intelekti",
+        "text": "Intelekti dhe interesat artistike janë dy aspektet më të rëndësishme dhe qendrore të hapjes ndaj përvojës. Ata që marrin pikë të larta në Intelekt e duan lojën me idetë. Ata janë mendjehapur ndaj ideve të reja dhe të pazakonta dhe u pëlqen të debatojnë çështje intelektuale. Ata shijojnë gjëegjëzat, enigmat dhe lojërat e trurit. Ata që marrin pikë të ulëta në Intelekt preferojnë të merren me njerëz ose gjëra sesa me ide. Ata i konsiderojnë ushtrimet intelektuale si humbje kohe. Intelekti nuk duhet të barazohet me inteligjencën. Intelekti është një stil intelektual, jo një aftësi intelektuale, megjithëse ata që marrin pikë të larta në Intelekt marrin pikë pak më të larta në testet standarde të inteligjencës."
+      },
+      {
+        "facet": 6,
+        "title": "Liberalizmi",
+        "text": "Liberalizmi psikologjik i referohet gatishmërisë për të sfiduar autoritetin, konvencionin dhe vlerat tradicionale. Në formën e tij më ekstreme, liberalizmi psikologjik mund të përfaqësojë madje armiqësi të hapur ndaj rregullave, simpati për shkelësit e ligjit dhe dashuri për paqartësinë, kaosin dhe çrregullimin. Konservatorët psikologjikë preferojnë sigurinë dhe stabilitetin e sjellë nga konformiteti me traditën. Liberalizmi dhe konservatorizmi psikologjik nuk janë identikë me përkatësinë politike, por sigurisht i prirrin individët drejt partive të caktuara politike."
+      }
+    ],
+    "translated_by": "translated by Gemini"
+  }
+]

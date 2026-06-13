@@ -1,0 +1,188 @@
+{
+  "en": {
+    "title": "Big Five Personality Test",
+    "description": "Discover your personality traits across five major domains: Openness, Conscientiousness, Extraversion, Agreeableness, and Neuroticism.",
+    "start_button": "Start Test",
+    "translated_by": "translated by Gemini"
+  },
+  "zh-cn": {
+    "title": "五大性格特质测试",
+    "description": "探索你在五个主要领域的性格特征：开放性、尽责性、外向性、宜人性和神经质。",
+    "start_button": "开始测试",
+    "translated_by": "由 Gemini 翻译"
+  },
+  "zh-hk": {
+    "title": "五大性格特質測試",
+    "description": "探索你在五個主要領域的性格特徵：開放性、盡責性、外向性、宜人性和神經質。",
+    "start_button": "開始測試",
+    "translated_by": "由 Gemini 翻譯"
+  },
+  "hi": {
+    "title": "बिग फाइव व्यक्तित्व परीक्षण",
+    "description": "पांच प्रमुख क्षेत्रों में अपने व्यक्तित्व लक्षणों की खोज करें: खुलापन, कर्तव्यनिष्ठा, बहिर्मुखता, सहमतता और विक्षुब्धता।",
+    "start_button": "परीक्षण शुरू करें",
+    "translated_by": "जेमिनी द्वारा अनुवादित"
+  },
+  "es": {
+    "title": "Test de Personalidad de los Cinco Grandes",
+    "description": "Descubre tus rasgos de personalidad en cinco dominios principales: Apertura, Responsabilidad, Extraversión, Amabilidad y Neuroticismo.",
+    "start_button": "Iniciar prueba",
+    "translated_by": "traducido por Gemini"
+  },
+  "fr": {
+    "title": "Test de personnalité des Big Five",
+    "description": "Découvrez vos traits de personnalité dans cinq domaines majeurs : Ouverture, Conscience, Extraversion, Agréabilité et Névrosisme.",
+    "start_button": "Commencer le test",
+    "translated_by": "traduit par Gemini"
+  },
+  "ru": {
+    "title": "Тест личности «Большая пятерка»",
+    "description": "Узнайте свои черты личности в пяти основных областях: открытость, добросовестность, экстраверсия, доброжелательность и нейротизм.",
+    "start_button": "Начать тест",
+    "translated_by": "переведено Gemini"
+  },
+  "id": {
+    "title": "Tes Kepribadian Big Five",
+    "description": "Temukan ciri-ciri kepribadian Anda di lima domain utama: Keterbukaan, Kesadaran, Ekstraversi, Keramahan, dan Neurotisme.",
+    "start_button": "Mulai Tes",
+    "translated_by": "diterjemahkan oleh Gemini"
+  },
+  "ur": {
+    "title": "بگ فائیو شخصیت کا ٹیسٹ",
+    "description": "پانچ بڑے شعبوں میں اپنی شخصیت کی خصوصیات دریافت کریں: کشادگی، دیانتداری، خارجیت، خوش اخلاقی، اور عصبی عارضہ۔",
+    "start_button": "ٹیسٹ شروع کریں",
+    "translated_by": "جیمنی کے ذریعہ ترجمہ کیا گیا۔"
+  },
+  "de": {
+    "title": "Big-Five-Persönlichkeitstest",
+    "description": "Entdecken Sie Ihre Persönlichkeitsmerkmale in f\u00fcnf Hauptbereichen: Offenheit, Gewissenhaftigkeit, Extraversion, Vertr\u00e4glichkeit und Neurotizismus.",
+    "start_button": "Test starten",
+    "translated_by": "\u00fcbersetzt von Gemini"
+  },
+  "ja": {
+    "title": "ビッグファイブ性格診断",
+    "description": "開放性、誠実性、外向性、協調性、神経症傾向の5つの主要な領域にわたるあなたの性格特性を明らかにします。",
+    "start_button": "テストを開始",
+    "translated_by": "Gemini による翻訳"
+  },
+  "it": {
+    "title": "Test della personalità Big Five",
+    "description": "Scopri i tuoi tratti di personalità in cinque domini principali: Apertura, Coscienziosità, Estroversione, Gradevolezza e Nevroticismo.",
+    "start_button": "Inizia il test",
+    "translated_by": "tradotto da Gemini"
+  },
+  "th": {
+    "title": "แบบทดสอบบุคลิกภาพ Big Five",
+    "description": "ค้นพบลักษณะบุคลิกภาพของคุณใน 5 ด้านหลัก: ความเปิดรับประสบการณ์, ความละเอียดรอบคอบ, ความเป็นมิตร, ความเข้ากับคนง่าย และความมั่นคงทางอารมณ์",
+    "start_button": "เริ่มทำแบบทดสอบ",
+    "translated_by": "แปลโดย Gemini"
+  },
+  "uk": {
+    "title": "Тест особистості «Велика п’ятірка»",
+    "description": "Дізнайтеся про свої риси особистості за п’ятьма основними сферами: відкритість, сумлінність, екстраверсія, доброзичливість і нейротизм.",
+    "start_button": "Почати тест",
+    "translated_by": "перекладено Gemini"
+  },
+  "da": {
+    "title": "Big Five personlighedstest",
+    "description": "Opdag dine personlighedstræk på tværs af fem store domæner: Åbenhed, Samvittighedsfuldhed, Ekstraversion, Venlighed og Neuroticisme.",
+    "start_button": "Start test",
+    "translated_by": "oversat af Gemini"
+  },
+  "no": {
+    "title": "Big Five personlighetstest",
+    "description": "Oppdag personlighetstrekkene dine innen fem hovedområder: Åpenhet, Planmessighet, Ekstraversjon, Medmenneskelighet og Nevrotisisme.",
+    "start_button": "Start test",
+    "translated_by": "oversat af Gemini"
+  },
+  "is": {
+    "title": "Big Five persónuleikapróf",
+    "description": "Uppgötvaðu persónueinkenni þín á fimm stórum sviðum: Víðsýni, Samviskusemi, Úthverfu, Samvinnuþýði og Taugaveiklun.",
+    "start_button": "Hefja próf",
+    "translated_by": "þýtt af Gemini"
+  },
+  "fi": {
+    "title": "Big Five -persoonallisuustesti",
+    "description": "Tutustu persoonallisuuden piirteisiisi viidellä pääalueella: Avoimuus, Tunnollisuus, Ulospäinsuuntautuneisuus, Soveltuvuus ja Neuroottisuus.",
+    "start_button": "Aloita testi",
+    "translated_by": "kääntänyt Gemini"
+  },
+  "nl": {
+    "title": "Big Five persoonlijkheidstest",
+    "description": "Ontdek je persoonlijkheidskenmerken in vijf hoofddomeinen: Openheid, Consciëntieusheid, Extraversie, Inschikkelijkheid en Neuroticisme.",
+    "start_button": "Start de test",
+    "translated_by": "vertaald door Gemini"
+  },
+  "ro": {
+    "title": "Testul de personalitate Big Five",
+    "description": "Descoperă-ți trăsăturile de personalitate în cinci domenii majore: Deschidere, Conştiinciozitate, Extraversie, Agreabilitate şi Nevrotism.",
+    "start_button": "Începe testul",
+    "translated_by": "tradus de Gemini"
+  },
+  "sq": {
+    "title": "Testi i Personalitetit të Pesë të Mëdhenjve",
+    "description": "Zbuloni tiparet tuaja të personalitetit në pesë fusha kryesore: Hapja, Ndërgjegjshmëria, Ekstraversioni, Pëlqyeshmëria dhe Neuroticizmi.",
+    "start_button": "Fillo Testin",
+    "translated_by": "përkthyer nga Gemini"
+  },
+  "sv": {
+    "title": "Big Five personlighetstest",
+    "description": "Upptäck dina personlighetsdrag inom fem stora områden: Öppenhet, Målmedvetenhet, Extraversion, Tillmötesgående och Neuroticism.",
+    "start_button": "Starta testet",
+    "translated_by": "översatt by Gemini"
+  },
+  "hr": {
+    "title": "Big Five test osobnosti",
+    "description": "Otkrijte svoje osobine ličnosti u pet glavnih domena: Otvorenost, Savjesnost, Ekstraverzija, Ugodnost i Neuroticizam.",
+    "start_button": "Započni test",
+    "translated_by": "preveo Gemini"
+  },
+  "et": {
+    "title": "Suure viisiku isiksusetest",
+    "description": "Avastage oma isiksuseomadused viies põhivaldkonnas: Avatus, Meelekindlus, Ekstravertsus, Sotsiaalsus ja Neurotism.",
+    "start_button": "Alusta testi",
+    "translated_by": "tõlkinud Gemini"
+  },
+  "pt-br": {
+    "title": "Teste de Personalidade Big Five",
+    "description": "Descubra seus traços de personalidade em cinco domínios principais: Abertura, Conscienciosidade, Extroversão, Amabilidade e Neuroticismo.",
+    "start_button": "Iniciar Teste",
+    "translated_by": "traduzido por Gemini"
+  },
+  "ar": {
+    "title": "اختبار الشخصية الخمسة الكبار",
+    "description": "اكتشف سمات شخصيتك عبر خمسة مجالات رئيسية: الانفتاح، والضمير، والانبساط، والمقبولية، والعصابية.",
+    "start_button": "ابدأ الاختبار",
+    "translated_by": "ترجمة Gemini"
+  },
+  "he": {
+    "title": "מבחן אישיות חמש התכונות הגדולות",
+    "description": "גלה את תכונות האישיות שלך בחמישה תחומים עיקריים: פתיחות, מצפוניות, מוחצנות, נעימות ונוירוטיות.",
+    "start_button": "התחל מבחן",
+    "translated_by": "תורגם על ידי Gemini"
+  },
+  "pl": {
+    "title": "Test osobowości Wielka Piątka",
+    "description": "Odkryj swoje cechy osobowości w pięciu głównych domenach: Otwartość, Sumienność, Ekstrawersja, Ugodowość i Neurotyczność.",
+    "start_button": "Rozpocznij test",
+    "translated_by": "przetłumaczone przez Gemini"
+  },
+  "ko": {
+    "title": "빅 파이브 성격 테스트",
+    "description": "개방성, 성실성, 외향성, 친화성, 신경증의 5가지 주요 영역에서 자신의 성격 특성을 알아보세요.",
+    "start_button": "테스트 시작",
+    "translated_by": "Gemini가 번역함"
+  },
+  "hu": {
+    "title": "Big Five személyiségteszt",
+    "description": "Fedezze fel személyiségjegyeit öt fő területen: Nyitottság, Lelkiismeretesség, Extraverzió, Barátságosság és Neuroticitás.",
+    "start_button": "Teszt indítása",
+    "translated_by": "Gemini által fordítva"
+  },
+  "fa": {
+    "title": "تست شخصیت پنج عامل بزرگ",
+    "description": "ویژگی های شخصیتی خود را در پنج حوزه اصلی کشف کنید: گشودگی، باوجدانی، برونگرایی، موافق بودن، و روان رنجوری.",
+    "start_button": "شروع تست",
+    "translated_by": "ترجمه شده توسط Gemini"
+  }
+}

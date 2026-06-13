@@ -1,0 +1,102 @@
+[
+  {
+    "domain": "A",
+    "title": "Ugodowość",
+    "shortDescription": "Ugodowość odzwierciedla różnice indywidualne w trosce o współpracę i harmonię społeczną. Osoby ugodowe cenią sobie dobre relacje z innymi.",
+    "description": "Są one zatem troskliwe, przyjazne, hojne, pomocne i chętne do kompromisu w imię dobra innych. Osoby ugodowe mają również optymistyczne podejście do natury ludzkiej. Wierzą, że ludzie są w gruncie rzeczy uczciwi, przyzwoici i godni zaufania. <br /><br /> Osoby mało ugodowe stawiają własny interes ponad dobre relacje z innymi. Są zazwyczaj obojętne na dobrostan innych i rzadko wykazują inicjatywę w pomaganiu. Czasami ich sceptycyzm wobec motywów innych ludzi sprawia, że są podejrzliwe, nieprzyjazne i niechętne do współpracy. <br /><br /> Ugodowość jest oczywiście zaletą w zdobywaniu i utrzymywaniu popularności. Ludzie ugodowi są bardziej lubiani. Z drugiej strony, ugodowość nie jest przydatna w sytuacjach wymagających twardych lub całkowicie obiektywnych decyzji. Osoby mało ugodowe mogą być doskonałymi naukowcami, krytykami lub żołnierzami.",
+    "results": [
+      { "score": "low", "text": "Twój wynik w skali Ugodowości jest niski, co wskazuje na mniejszą troskę o potrzeby innych niż o własne. Inni postrzegają Cię jako osobę twardą, krytyczną i bezkompromisową." },
+      { "score": "neutral", "text": "Twój poziom Ugodowości jest przeciętny, co wskazuje na pewną troskę o potrzeby innych, ale zazwyczaj niechęć do poświęcania się dla nich." },
+      { "score": "high", "text": "Twój wysoki poziom Ugodowości wskazuje na silne zainteresowanie potrzebami i dobrostanem innych. Jesteś osobą miłą, pełną empatii i skłonną do współpracy." }
+    ],
+    "facets": [
+      { "facet": 1, "title": "Zaufanie", "text": "Osoba o wysokim zaufaniu zakłada, że większość ludzi jest uczciwa, sprawiedliwa i ma dobre intencje. Osoby o niskim zaufaniu widzą innych jako egoistycznych, przebiegłych i potencjalnie niebezpiecznych." },
+      { "facet": 2, "title": "Prostolinijność", "text": "Osoby o wysokich wynikach nie widzą potrzeby udawania ani manipulowania innymi, są zatem szczere i autentyczne. Osoby o niskich wynikach uważają, że pewna doza oszustwa w relacjach społecznych onest niezbędna." },
+      { "facet": 3, "title": "Altruizm", "text": "Osoby altruistyczne czerpią autentyczną radość z pomagania innym. Są zatem chętne do wspierania potrzebujących. Osoby o niskich wynikach nie przepadają za pomaganiem; prośby o pomoc traktują jako obciążenie." },
+      { "facet": 4, "title": "Ustępliwość", "text": "Osoby o wysokich wynikach nie lubią konfrontacji. Są skłonne do kompromisów lub rezygnacji z własnych potrzeb, aby uniknąć konfliktów. Osoby o niskich wynikach częściej próbują wymusić swoją wolę." },
+      { "facet": 5, "title": "Skromność", "text": "Osoby o wysokich wynikach nie lubią twierdzić, że są lepsze od innych. Może to wynikać z niskiej samooceny, ale też z przekonania, że nieskromność jest niesmaczna." },
+      { "facet": 6, "title": "Skłonność do rozczulania się", "text": "Osoby o wysokich wynikach są wrażliwe i współczujące. Odczuwają ból innych i łatwo je poruszyć. Osoby o niskich wynikach nie ulegają silnie cierpieniu innych i cenią sobie obiektywizm." }
+    ],
+    "translated_by": "translated by Gemini"
+  },
+  {
+    "domain": "C",
+    "title": "Sumienność",
+    "shortDescription": "Sumienność dotyczy sposobu, w jaki kontrolujemy, regulujemy i kierujemy naszymi impulsami.",
+    "description": "Impulsy nie są same w sobie złe; czasami ograniczenia czasowe wymagają błyskawicznej decyzji, a działanie pod wpływem pierwszego impulsu może olla skuteczne. Również w chwilach zabawy spontaniczność może być radosna. <br /><br /> Niemniej jednak działanie pod wpływem impulsu może prowadzić do kłopotów. Niektóre impulsy są antyspołeczne. Innym problemem jest to, że czyny impulsywne dają natychmiastową nagrodę, ale niosą negatywne konsekwencje długofalowe, jak np. utrata pracy czy zniszczenie zdrowia. <br /><br /> Impulsywne zachowanie zmniejsza efektywność. Uniemożliwia rozważenie alternatyw. Utrudnia realizację projektów wymagających planowania. <br /><br /> Cechą inteligencji jest zdolność do myślenia o konsekwencjach przed działaniem. Wiąże się to z rozważaniem celów długoterminowych i planowaniem. Termin 'roztropność' dobrze oddaje ten aspekt sumienności. <br /><br /> Osoby sumienne są postrzegane jako inteligentne. Unikają kłopotów i osiągają sukcesy dzięki wytrwałości. Z drugiej strony, mogą być pracoholikami i chorobliwymi perfekcjonistami. <br /><br /> Osoby niesumienne mogą być krytykowane za nierzetelność, ale zazwyczaj doświadczają wielu ulotnych przyjemności.",
+    "results": [
+      { "score": "low", "text": "Twój wynik w skali Sumienności jest niski, co wskazuje, że wolisz żyć chwilą i robić to, co sprawia Ci przyjemność teraz. Twoja praca bywa niedbała i chaotyczna." },
+      { "score": "neutral", "text": "Twój wynik w skali Sumienności jest przeciętny. Oznacza to, że jesteś osobą dość rzetelną, zorganizowaną i posiadającą samokontrolę." },
+      { "score": "high", "text": "Twój wynik w skali Sumienności jest wysoki. Oznacza to, że wyznaczasz sobie jasne cele i dążysz do nich z determinacją. Ludzie postrzegają Cię jako osobę godną zaufania i pracowitą." }
+    ],
+    "facets": [
+      { "facet": 1, "title": "Poczucie kompetencji", "text": "Wiara we własne możliwości. Osoby o wysokich wynikach wierzą, że mają inteligencję i samokontrolę niezbędną do sukcesu. Osoby o niskich wynikach czują, że nie panują nad swoim życiem." },
+      { "facet": 2, "title": "Skłonność do porządku", "text": "Osoby o wysokich wynikach są dobrze zorganizowane, lubią rutynę i harmonogramy. Osoby o niskich wynikach bywają chaotyczne." },
+      { "facet": 3, "title": "Obowiązkowość", "text": "Siła poczucia obowiązku. Wysokie wyniki oznaczają silne zasady moralne. Niskie wyniki oznaczają, że zasady i reguły są postrzegane jako ograniczające." },
+      { "facet": 4, "title": "Dążenie do osiągnięć", "text": "Wysokie wyniki oznaczają silną potrzebę sukcesu i doskonałości. Niskie wyniki oznaczają zadowolenie z minimum wysiłku." },
+      { "facet": 5, "title": "Dyscyplina wewnętrzna", "text": "Zdolność do kontynuowania trudnych zadań aż do końca. Wysoka dyscyplina pozwala pokonywać niechęć i opierać się rozpraszaczom." },
+      { "facet": 6, "title": "Rozwaga", "text": "Tendencja do przemyślenia opcji przed działaniem. Wysokie wyniki oznaczają dawanie sobie czasu na decyzję. Niskie wyniki to robienie pierwszej rzeczy, która przyjdzie do głowy." }
+    ],
+    "translated_by": "translated by Gemini"
+  },
+  {
+    "domain": "E",
+    "title": "Ekstrawersja",
+    "shortDescription": "Ekstrawersja charakteryzuje się wyraźnym zaangażowaniem w świat zewnętrzny.",
+    "description": "Ekstrawertycy czerpią radość z przebywania z ludźmi, są pełni energii i często doświadczają pozytywnych emocji. Są entuzjastyczni i nastawieni na działanie. W grupach lubią mówić i przyciągać uwagę. <br /><br /> Introwertykom brakuje żywiołowości i poziomu energii ekstrawertyków. Są zazwyczaj cisi, powściągliwi i mniej zaangażowani sferę społeczną. Nie należy tego mylić z nieśmiałością; introwertyk po prostu potrzebuje mniej stymulacji i woli być sam. <br /><br /> Rezerwa introwertyka bywa mylona z nieprzyjaznością, ale w rzeczywistości introwertyk może być bardzo miły, gdy się do niego podejdzie.",
+    "results": [
+      { "score": "low", "text": "Twój wynik w skali Ekstrawersji jest niski, co oznacza, że jesteś osobą introwertyczną, powściągliwą i cichą. Lubisz samotność, a Twoje życie towarzyskie ogranicza się do kilku bliskich osób." },
+      { "score": "neutral", "text": "Twój wynik w skali Ekstrawersji jest przeciętny. Lubisz czas z innymi, ale cenisz sobie również chwile samotności." },
+      { "score": "high", "text": "Twój wynik w skali Ekstrawersji jest wysoki. Jesteś osobą towarzyską, energiczną i pełną życia. Przez większość czasu wolisz być wśród ludzi." }
+    ],
+    "facets": [
+      { "facet": 1, "title": "Serdeczność", "text": "Serdeczni ludzie lubią innych i okazują to. Łatwo nawiązują bliskie relacje. Niskie wyniki oznaczają dystans i rezerwę." },
+      { "facet": 2, "title": "Towarzyskość", "text": "Towarzyscy ludzie czerpią stymulację z obecności innych. Niskie wyniki oznaczają unikanie tłumów i większą potrzebę prywatności." },
+      { "facet": 3, "title": "Asertywność", "text": "Wysokie wyniki oznaczają skłonność do przewodzenia i kierowania innymi. Niskie wyniki to bycie raczej małomównym i pozwalanie innym na przejęcie inicjatywy." },
+      { "facet": 4, "title": "Aktywność", "text": "Osoby aktywne prowadzą szybkie, intensywne życie. Osoby o niskich wynikach preferują wolniejsze, bardziej relaksujące tempo." },
+      { "facet": 5, "title": "Poszukiwanie doznań", "text": "Wysokie wyniki oznaczają szybkie nudzenie się bez silnej stymulacji. Takie osoby kochają ryzyko i dreszczyk emocji. Niskie wyniki to niechęć do hałasu i zgiełku." },
+      { "facet": 6, "title": "Radosność", "text": "Mierzy pozytywny nastrój. Wysokie wyniki to częste odczuwanie szczęścia, entuzjazmu i optymizmu. Niskie wyniki to mniejsza skłonność do wysokiego poziomu energii." }
+    ],
+    "translated_by": "translated by Gemini"
+  },
+  {
+    "domain": "N",
+    "title": "Neurotyczność",
+    "shortDescription": "Neurotyczność odnosi się do tendencji do doświadczania negatywnych uczuć.",
+    "description": "Zygmunt Freud pierwotnie używał terminu 'nerwica' do opisania stanu cierpienia emocjonalnego i trudności w radzeniu sobie z życiem. Dzisiaj neurotyczność oznacza tendencję do negatywnych emocji. <br /><br /> Osoby o wysokich wynikach mogą odczuwać lęk, gniew lub depresję. Są one reaktywne emocjonalnie – reagują silnie na wydarzenia, które dla innych nie są istotne. <br /><br /> Ich reakcje emocjonalne trwają zazwyczaj długo, co sprawia, że często są w złym nastroju. Problemy te mogą utrudniać jasne myślenie i radzenie sobie ze stresem.",
+    "results": [
+      { "score": "low", "text": "Twój wynik w skali Neurotyczności jest niski, co oznacza, że jesteś osobą wyjątkowo spokojną, opanowaną i trudną do wytrącenia z równowagi." },
+      { "score": "neutral", "text": "Twój wynik w skali Neurotyczności jest przeciętny. Sytuacje stresowe bywają dla Ciebie trudne, ale zazwyczaj potrafisz sobie z nimi radzić." },
+      { "score": "high", "text": "Twój wynik w skali Neurotyczności jest wysoki. Łatwo Cię wyprowadzić z równowagi. Ludzie postrzegają Cię jako osobę wrażliwą i emocjonalną." }
+    ],
+    "facets": [
+      { "facet": 1, "title": "Lęk", "text": "Osoby lękowe często czują, że wydarzy się coś złego. Są spięte i nerwowe. Osoby o niskich wynikach są zazwyczaj spokojne i odważne." },
+      { "facet": 2, "title": "Gniewna niechęć", "text": "Osoby o wysokich wynikach wpadają w gniew, gdy sprawy nie idą po ich myśli. Są wrażliwe na punkcie sprawiedliwości. Niskie wyniki to rzadkie wpadanie w złość." },
+      { "facet": 3, "title": "Depresja", "text": "Mierzy skłonność do smutku i zniechęcenia. Wysokie wyniki to brak energii. Niskie wyniki to wolność od takich stanów." },
+      { "facet": 4, "title": "Nadmierna samokrytyczność", "text": "Osoby wrażliwe na opinię innych. Boją się odrzucenia i wyśmiania. Osoby o niskich wynikach nie czują się obserwowane ani oceniane." },
+      { "facet": 5, "title": "Impulsywność", "text": "Silne pragnienia, którym trudno się oprzeć. Orientacja na krótkotrwałą przyjemność. Niskie wyniki to brak ulegania pokusom." },
+      { "facet": 6, "title": "Nadwrażliwość", "text": "Wysokie wyniki to panika i bezradność pod presją. Niskie wyniki to pewność siebie i jasność umysłu w sytuacjach stresowych." }
+    ],
+    "translated_by": "translated by Gemini"
+  },
+  {
+    "domain": "O",
+    "title": "Otwartość na doświadczenie",
+    "shortDescription": "Otwartość na doświadczenie opisuje styl poznawczy, który odróżnia osoby kreatywne od konwencjonalnych.",
+    "description": "Osoby otwarte są ciekawe intelektualnie, wrażliwe na piękno i sztukę. Są bardziej świadome swoich uczuć. Myślą i działają w sposób indywidualistyczny. <br /><br /> Inną cechą jest łatwość myślenia symbolicznego i abstrakcyjnego. Może to przyjmować formę myślenia matematycznego, artystycznego lub kompozycji muzycznej. <br /><br /> Osoby o niskich wynikach mają węższe zainteresowania. Wolą rzeczy proste i oczywiste od złożonych. Bywają sceptyczne wobec sztuki i nauki. <br /><br /> Psycholodzy często przedstawiają otwartość jako coś pozytywnego, ale oba style są przydatne w różnych środowiskach. Styl intelektualny służy profesorom, ale styl zamknięty może być zaletą w pracy policji czy sprzedaży.",
+    "results": [
+      { "score": "low", "text": "Twój wynik w skali Otwartości jest niski. Wolisz proste i konkretne myślenie. Inni postrzegają Cię jako osobę praktyczną i tradycyjną." },
+      { "score": "neutral", "text": "Twój wynik w skali Otwartości jest przeciętny. Cenisz tradycję, ale chętnie próbujesz nowych rzeczy. Twoje myślenie nie jest ani zbyt proste, ani zbyt złożone." },
+      { "score": "high", "text": "Twój wynik w skali Otwartości jest wysoki. Kochasz nowości, różnorodność i zmiany. Jesteś osobą ciekawą świata i kreatywną." }
+    ],
+    "facets": [
+      { "facet": 1, "title": "Wyobraźnia", "text": "Dla osób o bogatej wyobraźni świat realny bywa zbyt zwyczajny. Używają fantazji do kreowania bogatszego świata. Niskie wyniki to orientacja na fakty." },
+      { "facet": 2, "title": "Estetyka", "text": "Wysokie wyniki to miłość do piękna w sztuce i naturze. Niskie wyniki to brak wrażliwości estetycznej i zainteresowania sztuką." },
+      { "facet": 3, "title": "Uczuciowość", "text": "Dobra świadomość własnych uczuć. Niskie wyniki to mniejsza świadomość emocji i mniejsza skłonność do ich wyrażania." },
+      { "facet": 4, "title": "Działanie", "text": "Chęć próbowania nowych rzeczy i podróżowania. Rutyna jest nudna. Niskie wyniki to dyskomfort przy zmianach i wybór rutyny." },
+      { "facet": 5, "title": "Idee", "text": "Miłość do zabawy ideami. Otwartość na nowe koncepcje i dyskusje intelektualne. Niskie wyniki to preferowanie konkretnych rzeczy i ludzi." },
+      { "facet": 6, "title": "Wartości", "text": "Gotowość do kwestionowania autorytetów i tradycyjnych wartości. Konserwatyści wolą stabilność i konformizm wobec tradycji." }
+    ],
+    "translated_by": "translated by Gemini"
+  }
+]

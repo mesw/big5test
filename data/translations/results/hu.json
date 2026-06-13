@@ -1,0 +1,102 @@
+[
+  {
+    "domain": "A",
+    "title": "Barátságosság",
+    "shortDescription": "A barátságosság az együttműködés és a társas harmónia iránti igény egyéni különbségeit tükrözi. A barátságos egyének értékelik a másokkal való jó viszonyt.",
+    "description": "Ebből adódóan figyelmesek, barátságosak, nagylelkűek, segítőkészek, és készek érdekeiket másokéival összehangolni. A barátságos emberek optimisták az emberi természetet illetően. Hisznek abban, hogy az emberek alapvetően tisztességesek és megbízhatóak. <br /><br /> A kevésbé barátságos egyének a saját érdekeiket a társas harmónia elé helyezik. Általában nem törődnek mások jólétével, és nem szívesen tesznek erőfeszítéseket másokért. Szkepszisük miatt gyakran gyanakvóak és barátságtalanok. <br /><br /> A barátságosság előnyös a népszerűség elérésében és megtartásában. A barátságos embereket jobban kedvelik. Másrészt nem hasznos olyan helyzetekben, amelyek kemény vagy objektív döntéseket igényelnek. A kevésbé barátságos emberek kiváló tudósok, kritikusok vagy katonák lehetnek.",
+    "results": [
+      { "score": "low", "text": "A barátságosság pontszáma alacsony, ami azt jelzi, hogy kevésbé törődik mások igényeivel, mint a sajátjaival. Mások keménynek, kritikusnak és hajlíthatatlannak látják Önt." },
+      { "score": "neutral", "text": "A barátságosság szintje átlagos, ami azt jelzi, hogy valamennyire törődik mások igényeivel, de általában nem szívesen hoz áldozatot másokért." },
+      { "score": "high", "text": "A magas barátságossági szint erős érdeklődést jelez mások igényei és jóléte iránt. Ön kellemes, együttérző és együttműködő." }
+    ],
+    "facets": [
+      { "facet": 1, "title": "Bizalom", "text": "A bizalommal teli ember feltételezi, hogy a legtöbb ember tisztességes és jó szándékú. Az alacsony bizalmúak önzőnek és veszélyesnek látják a többieket." },
+      { "facet": 2, "title": "Őszinteség", "text": "A magas pontszámot elérők nem látják szükségét a tettetésnek vagy manipulációnak, ezért nyíltak és őszinték. Az alacsony pontszámot elérők szerint a megtévesztés néha szükséges." },
+      { "facet": 3, "title": "Altruizmus", "text": "Az altruista emberek számára a segítségnyújtás jutalom. Szívesen segítenek a rászorulóknak. Az alacsony pontszámot elérők nem szívesen segítenek, tehernek élik meg a kéréseket." },
+      { "facet": 4, "title": "Együttműködés", "text": "A magas pontszámot elérők kerülik a konfrontációt. Készek a kompromisszumra a harmónia érdekében. Az alacsony pontszámúak hajlamosak megfélemlíteni másokat." },
+      { "facet": 5, "title": "Szerénység", "text": "A magas pontszámot elérők nem szeretik hangoztatni, hogy különbek másoknál. Azok, akik felsőbbrendűnek vallják magukat, gyakran arrogánsnak tűnnek." },
+      { "facet": 6, "title": "Együttérzés", "text": "A magas pontszámot elérők lágyszívűek és könyörületesek. Átélik mások fájdalmát. Az alacsony pontszámúakat nem érinti meg mélyen az emberi szenvedés." }
+    ],
+    "translated_by": "translated by Gemini"
+  },
+  {
+    "domain": "C",
+    "title": "Lelkiismeretesség",
+    "shortDescription": "A lelkiismeretesség az impulzusaink kontrollálásának, szabályozásának és irányításának módjára vonatkozik.",
+    "description": "Az impulzusok nem eredendően rosszak; néha a gyors döntés hatékony lehet. Játék közben a spontaneitás szórakoztató is lehet. <br /><br /> Ennek ellenére az impulzív cselekvés bajba sodorhat. Egyes impulzusok antiszociálisak, és nemcsak másoknak ártanak, hanem megtorlást is vonhatnak maguk után. Másik probléma, hogy az impulzív tettek azonnali jutalmat adnak, de hosszú távon károsak lehetnek (pl. munka elvesztése, egészségromlás). <br /><br /> Az impulzív viselkedés csökkenti a hatékonyságot. Gátolja az alternatívák mérlegelését és a folyamatos munkát igénylő projekteket. <br /><br /> Az intelligencia egyik jele a következmények átgondolása. A 'megfontoltság' kifejezés jól leírja ezt a tartományt. <br /><br /> A lelkiismeretes embereket intelligensnek látják. Elkerülik a bajt és sikereket érnek el a tervezés révén. Negatív oldala a kényszeres perfekcionizmus és a munkamánia lehet. <br /><br /> A kevésbé lelkiismereteseket megbízhatatlannak tarthatják, de sok rövid távú örömöt tapasztalnak meg.",
+    "results": [
+      { "score": "low", "text": "A lelkiismeretesség pontszáma alacsony, ami azt jelzi, hogy szeret a mának élni. Munkája gyakran hanyag és szervezetlen." },
+      { "score": "neutral", "text": "A lelkiismeretesség pontszáma átlagos. Ez azt jelenti, hogy Ön meglehetősen megbízható, szervezett és önkontrollal rendelkezik." },
+      { "score": "high", "text": "A lelkiismeretesség pontszáma magas. Ez azt jelenti, hogy világos célokat tűz ki és határozottan követi azokat. Az emberek megbízhatónak és szorgalmasnak tartják." }
+    ],
+    "facets": [
+      { "facet": 1, "title": "Önhatékonyság", "text": "A képességeinkbe vetett hit. A magas pontszámúak hisznek abban, hogy megvan a tudásuk és akaraterejük a sikerhez. Az alacsony pontszámúak nem érzik úgy, hogy irányítják az életüket." },
+      { "facet": 2, "title": "Rendszeretet", "text": "A magas pontszámúak jól szervezettek, szeretik a rutint és a terveket. Az alacsony pontszámúak gyakran szétszórtak." },
+      { "facet": 3, "title": "Kötelességtudat", "text": "A kötelességérzet erőssége. A magas pontszámúaknak erős morális kötelességérzetük van. Az alacsony pontszámúak a szabályokat korlátozónak érzik." },
+      { "facet": 4, "title": "Teljesítményre törekvés", "text": "A kiválóságra való törekvés. A siker iránti vágy a kitűzött célok felé hajtja őket. Az alacsony pontszámúak megelégszenek a minimális munkával." },
+      { "facet": 5, "title": "Önfegyelem", "text": "Az a képesség, hogy a nehéz feladatokat is befejezzük. A magas önfegyelműek képesek leküzdeni a halogatást." },
+      { "facet": 6, "title": "Megfontoltság", "text": "A lehetőségek átgondolása cselekvés előtt. Az alacsony pontszámúak gyakran azt teszik vagy mondják, ami először az eszükbe jut." }
+    ],
+    "translated_by": "translated by Gemini"
+  },
+  {
+    "domain": "E",
+    "title": "Extraverzió",
+    "shortDescription": "Az extraverziót a külvilággal való élénk kapcsolat jellemzi.",
+    "description": "Az extravertáltak élvezik az emberek társaságát, tele vannak energiával és gyakran tapasztalnak pozitív érzelmeket. Lelkesek és akciódús életet élnek. Szeretnek beszélni és magukra vonni a figyelmet. <br /><br /> Az introvertáltakból hiányzik ez az energia. Inkább csendesek, megfontoltak és visszahúzódóak. Ez nem félénkséget jelent; egyszerűen kevesebb stimulációra van szükségük és preferálják az egyedüllétet. <br /><br /> Az introvertáltak távolságtartását gyakran barátságtalanságnak nézik, pedig valójában nagyon kedvesek tudnak lenni, ha megszólítják őket.",
+    "results": [
+      { "score": "low", "text": "Az extraverzió pontszáma alacsony, ami azt jelzi, hogy Ön introvertált, tartózkodó és csendes. Élvezi a magányt." },
+      { "score": "neutral", "text": "Az extraverzió pontszáma átlagos. Szeret másokkal lenni, de értékeli az egyedül töltött időt is." },
+      { "score": "high", "text": "Az extraverzió pontszáma magas. Ön társaságkedvelő, energikus és életvidám. Legszívesebben emberek között van." }
+    ],
+    "facets": [
+      { "facet": 1, "title": "Barátságosság", "text": "A barátságos emberek őszintén kedvelik a többieket és ezt ki is mutatják. Az alacsony pontszámúak távolságtartóbbak." },
+      { "facet": 2, "title": "Társasági igény", "text": "Élvezik a tömeget és a nyüzsgést. Az alacsony pontszámúak elkerülik a nagy csoportokat, több magánszférára van szükségük." },
+      { "facet": 3, "title": "Dominancia", "text": "Szeretnek beszélni és irányítani. Gyakran válnak vezetővé. Az alacsony pontszámúak hagyják, hogy mások irányítsanak." },
+      { "facet": 4, "title": "Aktivitásszint", "text": "Gyors tempójú, elfoglalt életet élnek. Az alacsony pontszámúak a lassabb, nyugodtabb tempót kedvelik." },
+      { "facet": 5, "title": "Izgalomkeresés", "text": "Hamar elunja magát stimuláció nélkül. Szeretik a kockázatot. Az alacsony pontszámúakat zavarja a zaj és a felfordulás." },
+      { "facet": 6, "title": "Vidámság", "text": "A pozitív hangulatot méri. A magas pontszámúak gyakran boldogok és optimisták. Az alacsony pontszámúakra kevésbé jellemző ez a túláradó jókedv." }
+    ],
+    "translated_by": "translated by Gemini"
+  },
+  {
+    "domain": "N",
+    "title": "Neuroticizmus",
+    "shortDescription": "A neuroticizmus a negatív érzelmek átélésére való hajlamra utal.",
+    "description": "Freud eredetileg a 'neurózis' szót használta a lelki gyötrelem leírására. Ma a neuroticizmus a negatív érzések megtapasztalásának hajlamát jelenti. <br /><br /> A magas pontszámúak szorongást, haragot vagy depressziót élhetnek át. Érzelmileg reaktívak, olyan dolgokra is hevesen reagálnak, amik másokat nem érintenének. <br /><br /> A negatív reakcióik gyakran sokáig tartanak, ezért gyakran rosszkedvűek. Ez nehezítheti a tiszta gondolkodást és a stresszel való megküzdést.",
+    "results": [
+      { "score": "low", "text": "A neuroticizmus pontszáma alacsony, ami azt jelzi, hogy Ön kivételesen nyugodt és kiegyensúlyozott." },
+      { "score": "neutral", "text": "A neuroticizmus pontszáma átlagos. A stresszes helyzetek felkavarják, de általában képes túllépni rajtuk." },
+      { "score": "high", "text": "A neuroticizmus pontszáma magas. Könnyen kibillen az egyensúlyából, mások érzékenynek tartják Önt." }
+    ],
+    "facets": [
+      { "facet": 1, "title": "Szorongás", "text": "Gyakran érzik úgy, hogy valami rossz fog történni. Feszültek és idegesek. Az alacsony pontszámúak bátrak és nyugodtak." },
+      { "facet": 2, "title": "Harag", "text": "Dühösek lesznek, ha a dolgok nem úgy alakulnak, ahogy szeretnék. Érzékenyek az igazságtalanságra. Az alacsony pontszámúak ritkán dühösek." },
+      { "facet": 3, "title": "Depresszió", "text": "A szomorúságra és elcsüggedésre való hajlamot méri. A magas pontszámúakból hiányzik az energia. Az alacsony pontszámúak mentesek ezektől az érzésektől." },
+      { "facet": 4, "title": "Gátlásosság", "text": "Érzékenyek arra, mit gondolnak róluk mások. Félnek az elutasítástól, ezért feszélyezettek társaságban. Az alacsony pontszámúak nem érzik úgy, hogy mindenki őket figyeli." },
+      { "facet": 5, "title": "Mértéktelenség", "text": "Erős sóvárgást éreznek, aminek nehezen állnak ellen. A rövid távú örömöket keresik. Az alacsony pontszámúak nem éreznek ellenállhatatlan vágyat az élvezetek iránt." },
+      { "facet": 6, "title": "Sebezhetőség", "text": "Pánikot és tehetetlenséget élnek meg nyomás alatt. Az alacsony pontszámúak magabiztosabbak és tisztábban gondolkodnak stressz alatt." }
+    ],
+    "translated_by": "translated by Gemini"
+  },
+  {
+    "domain": "O",
+    "title": "Nyitottság a tapasztalatokra",
+    "shortDescription": "A nyitottság a kognitív stílus egy dimenziója, amely megkülönbözteti a kreatív embereket a konvencionálisaktól.",
+    "description": "A nyitott emberek kíváncsiak, értékelik a művészetet és érzékenyek a szépségre. Tudatosabbak az érzelmeikkel kapcsolatban. Egyéni módon gondolkodnak és cselekszenek. <br /><br /> Jellemző rájuk a szimbólumokban és absztrakciókban való gondolkodás. Ez megnyilvánulhat matematikai, logikai vagy művészeti formában is. <br /><br /> Az alacsony pontszámúak érdeklődése szűkebb körű. A nyilvánvaló dolgokat kedvelik a bonyolultakkal szemben. A művészeteket és tudományokat néha haszontalannak tartják. <br /><br /> Bár a pszichológusok gyakran a nyitottságot tartják érettebbnek, mindkét stílus hasznos különböző környezetekben (pl. a zárt gondolkodás előnyös lehet a rendőrségi munkában).",
+    "results": [
+      { "score": "low", "text": "A nyitottság pontszáma alacsony. Szeret egyszerűen gondolkodni, mások gyakorlatiasnak látják Önt." },
+      { "score": "neutral", "text": "A nyitottság pontszáma átlagos. Kedveli a hagyományokat, de nyitott az újra is. Gondolkodása se nem túl egyszerű, se nem túl bonyolult." },
+      { "score": "high", "text": "A nyitottság pontszáma magas. Kedveli az újdonságokat, a változatosságot és a változást. Ön kíváncsi és kreatív." }
+    ],
+    "facets": [
+      { "facet": 1, "title": "Képzelet", "text": "A fantázia segítségével egy gazdagabb világot teremtenek. Az alacsony pontszámúak inkább a tényekre koncentrálnak." },
+      { "facet": 2, "title": "Esztétikai érzék", "text": "Szeretik a szépséget a művészetben és a természetben. Az alacsony pontszámúakból hiányzik ez az esztétikai érzékenység." },
+      { "facet": 3, "title": "Érzelmi átélőképesség", "text": "Tisztában vannak az érzéseikkel. Az alacsony pontszámúak kevésbé tudatosak érzelmileg és nem mutatják ki azokat nyíltan." },
+      { "facet": 4, "title": "Vállalkozókedv", "text": "Szívesen próbálnak ki új dolgokat és utaznak. A rutin untatja őket. Az alacsony pontszámúak a megszokott rutint kedvelik." },
+      { "facet": 5, "title": "Intellektus", "text": "Szeretnek elmélyedni az ötletekben és vitázni intellektuális kérdésekről. Az alacsony pontszámúak inkább az emberekkel vagy tárgyakkal foglalkoznak." },
+      { "facet": 6, "title": "Liberalizmus", "text": "Készek megkérdőjelezni a tekintélyt és a hagyományos értékeket. A konzervatívok a stabilitást és a hagyományok követését preferálják." }
+    ],
+    "translated_by": "translated by Gemini"
+  }
+]

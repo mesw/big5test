@@ -22,26 +22,50 @@ ApplicationWindow {
     property color neutralColor: isDarkMode ? "#aaaaaa" : "gray"
     property color dividerColor: isDarkMode ? "#333333" : "#eeeeee"
 
-    RowLayout {
+    property var availableLanguages: questionModel.getAvailableLanguages()
+    property string currentLanguageCode: "en"
+    property var currentChoices: ["1", "2", "3", "4", "5"]
+    property var uiTranslations: ({})
+
+    onCurrentLanguageCodeChanged: {
+        questionModel.loadQuestions(currentLanguageCode)
+        currentChoices = questionModel.getChoices(currentLanguageCode)
+        uiTranslations = questionModel.getUiTranslations(currentLanguageCode)
+        if (stackLayout.currentIndex === 2) {
+            generateFinalResults()
+        }
+    }
+
+    onAvailableLanguagesChanged: {
+        uiTranslations = questionModel.getUiTranslations(currentLanguageCode)
+    }
+
+    // --- Global Header ---
+    Item {
+        id: globalHeader
         anchors.top: parent.top
         anchors.left: parent.left
-        anchors.margins: 15
+        anchors.right: parent.right
+        height: 60
         z: 10
 
         ComboBox {
             id: languageSelector
-            Layout.preferredWidth: 180
+            anchors.left: parent.left
+            anchors.verticalCenter: parent.verticalCenter
+            anchors.leftMargin: 15
+            width: 100
             font.pixelSize: 13
             model: availableLanguages
             textRole: "name"
             valueRole: "code"
+            displayText: currentValue ? currentValue.toUpperCase() : ""
             
             onActivated: {
                 currentLanguageCode = currentValue
             }
             
             Component.onCompleted: {
-                // Find English index by default
                 for (var i = 0; i < count; i++) {
                     if (model[i].code === "en") {
                         currentIndex = i
@@ -53,35 +77,21 @@ ApplicationWindow {
                 }
             }
         }
-    }
 
-    RowLayout {
-        anchors.top: parent.top
-        anchors.right: parent.right
-        anchors.margins: 15
-        spacing: 15
-        z: 10
+        RowLayout {
+            anchors.right: parent.right
+            anchors.verticalCenter: parent.verticalCenter
+            anchors.rightMargin: 15
+            spacing: 10
 
-        Label {
-            text: "Dark Mode"
-            font.pixelSize: 13
-            Layout.alignment: Qt.AlignVCenter
-        }
-        Switch {
-            checked: isDarkMode
-            onCheckedChanged: isDarkMode = checked
-        }
-    }
-
-    property var availableLanguages: questionModel.getAvailableLanguages()
-    property string currentLanguageCode: "en"
-    property var currentChoices: ["1", "2", "3", "4", "5"]
-
-    onCurrentLanguageCodeChanged: {
-        questionModel.loadQuestions(currentLanguageCode)
-        currentChoices = questionModel.getChoices(currentLanguageCode)
-        if (stackLayout.currentIndex === 2) {
-            generateFinalResults()
+            Label {
+                text: "Dark Mode"
+                font.pixelSize: 13
+            }
+            Switch {
+                checked: isDarkMode
+                onCheckedChanged: isDarkMode = checked
+            }
         }
     }
 
@@ -113,7 +123,6 @@ ApplicationWindow {
             
             if (!scoreData) continue;
 
-            // Find matching result text (high, low, neutral)
             var resText = "";
             for (var j = 0; j < tpl.results.length; j++) {
                 if (tpl.results[j].score === scoreData.result) {
@@ -122,7 +131,6 @@ ApplicationWindow {
                 }
             }
 
-            // Map facets
             var mergedFacets = [];
             for (var f = 0; f < tpl.facets.length; f++) {
                 var fTpl = tpl.facets[f];
@@ -142,7 +150,8 @@ ApplicationWindow {
                 score: scoreData.score,
                 resultLabel: scoreData.result,
                 resultText: resText,
-                facets: mergedFacets
+                facets: mergedFacets,
+                translatedBy: tpl.translated_by || ""
             });
         }
         finalResultsData = merged;
@@ -150,31 +159,49 @@ ApplicationWindow {
 
     StackLayout {
         id: stackLayout
-        anchors.fill: parent
+        anchors.top: globalHeader.bottom
+        anchors.bottom: parent.bottom
+        anchors.left: parent.left
+        anchors.right: parent.right
         currentIndex: 0
 
         // View 0: Intro
         Item {
             ColumnLayout {
                 anchors.centerIn: parent
+                width: Math.min(parent.width - 40, 600)
                 spacing: 30
 
                 Label {
-                    text: "Big Five Personality Test"
+                    text: uiTranslations.title || "Big Five Personality Test"
                     font.pixelSize: 32
                     font.bold: true
                     Layout.alignment: Qt.AlignHCenter
+                    horizontalAlignment: Text.AlignHCenter
+                    wrapMode: Text.WordWrap
+                    Layout.fillWidth: true
                 }
 
                 Label {
-                    text: "Discover your personality traits across five major domains: \nOpenness, Conscientiousness, Extraversion, Agreeableness, and Neuroticism."
+                    text: uiTranslations.description || ""
                     font.pixelSize: 16
                     horizontalAlignment: Text.AlignHCenter
+                    wrapMode: Text.WordWrap
+                    Layout.alignment: Qt.AlignHCenter
+                    Layout.fillWidth: true
+                }
+
+                Label {
+                    text: uiTranslations.translated_by || ""
+                    font.pixelSize: 11
+                    font.italic: true
+                    color: neutralColor
+                    visible: !!uiTranslations.translated_by && currentLanguageCode !== "en"
                     Layout.alignment: Qt.AlignHCenter
                 }
 
                 Button {
-                    text: "Start Test"
+                    text: uiTranslations.start_button || "Start Test"
                     font.pixelSize: 18
                     Layout.alignment: Qt.AlignHCenter
                     Layout.preferredWidth: 200
@@ -188,7 +215,7 @@ ApplicationWindow {
         Item {
             ColumnLayout {
                 anchors.fill: parent
-                anchors.margins: 40
+                anchors.margins: 20
                 spacing: 30
 
                 Label {
@@ -200,7 +227,7 @@ ApplicationWindow {
 
                 Rectangle {
                     Layout.fillWidth: true
-                    height: 150
+                    Layout.preferredHeight: childrenRect.height + 60
                     color: cardBgColor
                     radius: 10
                     border.color: cardBorderColor
@@ -218,15 +245,36 @@ ApplicationWindow {
                     }
                 }
 
-                RowLayout {
-                    Layout.alignment: Qt.AlignHCenter
-                    spacing: 15
+                // Response Buttons using Flow for responsive wrapping
+                Flow {
+                    Layout.fillWidth: true
+                    spacing: 10
 
-                    Button { text: currentChoices[0] || "1"; onClicked: submit(1) }
-                    Button { text: currentChoices[1] || "2"; onClicked: submit(2) }
-                    Button { text: currentChoices[2] || "3"; onClicked: submit(3) }
-                    Button { text: currentChoices[3] || "4"; onClicked: submit(4) }
-                    Button { text: currentChoices[4] || "5"; onClicked: submit(5) }
+                    Button { 
+                        text: currentChoices[0] || "1"; 
+                        onClicked: submit(1); 
+                        width: Math.max(160, (parent.width - 40) / 5) 
+                    }
+                    Button { 
+                        text: currentChoices[1] || "2"; 
+                        onClicked: submit(2); 
+                        width: Math.max(160, (parent.width - 40) / 5) 
+                    }
+                    Button { 
+                        text: currentChoices[2] || "3"; 
+                        onClicked: submit(3); 
+                        width: Math.max(160, (parent.width - 40) / 5) 
+                    }
+                    Button { 
+                        text: currentChoices[3] || "4"; 
+                        onClicked: submit(4); 
+                        width: Math.max(160, (parent.width - 40) / 5) 
+                    }
+                    Button { 
+                        text: currentChoices[4] || "5"; 
+                        onClicked: submit(5); 
+                        width: Math.max(160, (parent.width - 40) / 5) 
+                    }
                 }
                 
                 Item { Layout.fillHeight: true } // Spacer
@@ -238,6 +286,7 @@ ApplicationWindow {
             ColumnLayout {
                 anchors.fill: parent
                 anchors.margins: 20
+                spacing: 20
                 
                 Label {
                     text: "Your Personality Profile"
@@ -274,6 +323,7 @@ ApplicationWindow {
                                     font.pixelSize: 22
                                     font.bold: true
                                     Layout.fillWidth: true
+                                    wrapMode: Text.WordWrap
                                 }
                                 Label {
                                     text: "Score: " + modelData.score + " (" + modelData.resultLabel.toUpperCase() + ")"
@@ -288,6 +338,15 @@ ApplicationWindow {
                                 font.pixelSize: 16
                                 wrapMode: Text.WordWrap
                                 Layout.fillWidth: true
+                            }
+
+                            Label {
+                                text: modelData.translatedBy
+                                font.pixelSize: 10
+                                font.italic: true
+                                color: neutralColor
+                                visible: !!modelData.translatedBy
+                                Layout.alignment: Qt.AlignRight
                             }
 
                             Rectangle {
@@ -311,6 +370,7 @@ ApplicationWindow {
                                         text: "• " + modelData.title
                                         font.pixelSize: 14
                                         Layout.fillWidth: true
+                                        wrapMode: Text.WordWrap
                                     }
                                     Label {
                                         text: modelData.score + " (" + modelData.resultLabel + ")"

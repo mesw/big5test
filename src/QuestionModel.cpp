@@ -203,3 +203,25 @@ QVariantList QuestionModel::getChoices(const QString &langCode) const
     }
     return texts.isEmpty() ? QVariantList{"1", "2", "3", "4", "5"} : texts;
 }
+
+QVariantMap QuestionModel::getUiTranslations(const QString &langCode) const
+{
+    QFile file(":/qt/qml/Big5App/data/ui_translations.json");
+    if (!file.open(QIODevice::ReadOnly | QIODevice::Text)) {
+        return QVariantMap();
+    }
+    QByteArray fileData = file.readAll();
+    file.close();
+
+    QJsonDocument jsonDoc = QJsonDocument::fromJson(fileData);
+    if (!jsonDoc.isObject()) return QVariantMap();
+
+    QJsonObject allUi = jsonDoc.object();
+    if (allUi.contains(langCode) && allUi[langCode].isObject()) {
+        return allUi[langCode].toObject().toVariantMap();
+    } else if (allUi.contains("en") && allUi["en"].isObject()) {
+        return allUi["en"].toObject().toVariantMap();
+    }
+
+    return QVariantMap();
+}

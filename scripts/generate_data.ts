@@ -39,8 +39,15 @@ for (const lang of languages) {
         const results = require(`../third_party/bigfive-web/packages/results/src/data/${code}`).default;
         allResults[code] = results;
     } catch (e) {
-        console.warn(`[Warning] Missing results for ${code}. Fallback to en.`);
-        allResults[code] = require(`../third_party/bigfive-web/packages/results/src/data/en`).default;
+        // Check if we have a generated translation file
+        const translationPath = path.join(dataOutputDir, 'translations', 'results', `${code}.json`);
+        if (fs.existsSync(translationPath)) {
+            console.log(`[Info] Using Gemini translation for results in ${code}`);
+            allResults[code] = JSON.parse(fs.readFileSync(translationPath, 'utf8'));
+        } else {
+            console.warn(`[Warning] Missing results for ${code}. Fallback to en.`);
+            allResults[code] = require(`../third_party/bigfive-web/packages/results/src/data/en`).default;
+        }
     }
 }
 

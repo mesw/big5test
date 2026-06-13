@@ -1,0 +1,102 @@
+[
+  {
+    "domain": "A",
+    "title": "Sotsiaalsus (Agreeableness)",
+    "shortDescription": "Sotsiaalsus peegeldab individuaalseid erinevusi hoolivuses, koostöös ja sotsiaalses harmoonias. Sotsiaalsed isikud väärtustavad teistega läbisaamist.",
+    "description": "Seetõttu on nad tähelepanelikud, sõbralikud, helded, abivalmid ja valmis tegema järeleandmisi oma huvides teiste nimel. Sotsiaalsetel inimestel on ka optimistlik vaade inimloomusele. Nad usuvad, et inimesed on põhimõtteliselt ausad, korralikud ja usaldusväärsed. <br /><br /> Vähem sotsiaalsed isikud seavad enesehuvid kõrgemale teistega läbisaamisest. Nad on üldiselt ükskõiksed teiste heaolu suhtes ja seetõttu ei kipu nad end teiste nimel pingutama. Mõnikord põhjustab nende skeptilisus teiste motiivide suhtes kahtlustust, ebasõbralikkust ja koostöösoovimatust. <br /><br /> Sotsiaalsus on ilmselgelt kasulik populaarsuse saavutamiseks ja hoidmiseks. Sotsiaalsed inimesed meeldivad teistele rohkem kui vähem sotsiaalsed isikud. Teisest küljest ei ole sotsiaalsus kasulik olukordades, mis nõuavad karme või täielikult objektiivseid otsuseid. Vähem sotsiaalsed inimesed võivad olla suurepärased teadlased, kriitikud või sõdurid.",
+    "results": [
+      { "score": "low", "text": "Teie sotsiaalsuse skoor on madal, mis viitab väiksemale murele teiste vajaduste kui enda omade pärast. Inimesed näevad teid kui karmikäelist, kriitilist ja järeleandmatut." },
+      { "score": "neutral", "text": "Teie sotsiaalsuse tase on keskmine, mis viitab mõningasele murele teiste vajaduste pärast, kuid üldiselt soovimatusele ennast teiste nimel ohverdada." },
+      { "score": "high", "text": "Teie kõrge sotsiaalsuse tase viitab tugevale huvile teiste vajaduste ja heaolu vastu. Te olete meeldiv, kaastundlik ja koostööaldis." }
+    ],
+    "facets": [
+      { "facet": 1, "title": "Usaldus", "text": "Kõrge usaldusega isik eeldab, et enamik inimesi on ausad, õiglased ja heade kavatsustega. Madala usaldusega isikud näevad teisi isekate, kavalate ja potentsiaalselt ohtlikena." },
+      { "facet": 2, "title": "Moraalsus", "text": "Kõrge skooriga isikud ei näe vajadust teeskluse või manipuleerimise järele teistega suheldes ning on seetõttu siirad, avameelsed ja ausad. Madala skooriga isikud usuvad, et sotsiaalsetes suhetes on teatud määral petmine vajalik." },
+      { "facet": 3, "title": "Altruism", "text": "Altruistlikud inimesed leiavad, et teiste aitamine on tõeliselt rahuldust pakkuv. Seetõttu on nad üldiselt valmis aitama neid, kes on hädas. Nad leiavad, et teiste heaks tegemine on eneseteostuse vorm." },
+      { "facet": 4, "title": "Koostööaldisus", "text": "Inimesed, kes saavad siin kõrge skoori, ei salli konflikte. Nad on valmis tegema järeleandmisi või eitama oma vajadusi, et teistega läbi saada. Madala skooriga isikud kipuvad teisi hirmutama, et oma tahtmist saada." },
+      { "facet": 5, "title": "Tagasihoidlikkus", "text": "Kõrge skooriga isikud ei soovi väita, et nad on teistest paremad. Mõnel juhul võib see tulla madalast enesehinnangust, kuid paljud peavad eneseupitamist lihtsalt ebasündsaks." },
+      { "facet": 6, "title": "Kaastunne", "text": "Kõrge skooriga inimesed on hellasüdamlikud ja kaastundlikud. Nad tunnevad teiste valu ja neid on lihtne halastusele ajendada. Madala skooriga isikuid kannatused sügavalt ei puuduta." }
+    ],
+    "translated_by": "translated by Gemini"
+  },
+  {
+    "domain": "C",
+    "title": "Meelekindlus (Conscientiousness)",
+    "shortDescription": "Meelekindlus puudutab viisi, kuidas me kontrollime, reguleerime ja suuname oma impulsse.",
+    "description": "Impulsid ei ole iseenesest halvad; vahel nõuab ajapiirang kiiret otsust ja esimese impulsi ajel tegutsemine võib olla tõhus. Samuti võib mängulisel ajal spontaanne tegutsemine olla lõbus. <br /><br /> Sellegipoolest võib impulsi ajel tegutsemine põhjustada probleeme. Mõned impulsid on antisotsiaalsed. Kontrollimatud antisotsiaalsed aktid ei kahjusta mitte ainult teisi ühiskonnaliikmeid, vaid võivad tuua kaasa ka karistuse. Teine probleem on see, et impulsiivsed teod pakuvad sageli kohest tasu, kuid neil on ebasoovitavad pikaajalised tagajärjed. <br /><br /> Impulsiivne käitumine vähendab inimese tõhusust. See ei võimalda kaaluda alternatiivseid tegevusi, millest mõned oleksid olnud targemad. Impulsiivsus takistab ka projekte, mis nõuavad organiseeritud samme. <br /><br /> Intelligentsuse tunnus on võime mõelda tuleviku tagajärgedele enne tegutsemist. Intelligentne tegevus hõlmab pikaajaliste eesmärkide kaalumist, planeerimist ja püsivust hoolimata lühiajalistest impulssidest. Mõiste 'ettenägelikkus' kirjeldab seda hästi. <br /><br /> Kõrge meelekindlusega inimesi tajutakse intelligentsetena. Kasu on ilmne: nad väldivad hädasid ja saavutavad edu läbi planeerimise. Negatiivse poole pealt võivad nad olla kompulsiivsed perfektsionistid ja tööhullud. <br /><br /> Vähem meelekindlaid inimesi võidakse kritiseerida ebakindluse ja ambitsioonikuse puudumise pärast, kuid nad kogevad palju lühiajalisi rõõme.",
+    "results": [
+      { "score": "low", "text": "Teie meelekindluse skoor on madal, mis viitab sellele, et teile meeldib elada hetkes ja teha seda, mis tundub praegu hea. Teie töö kipub olema lohakas ja organiseerimatu." },
+      { "score": "neutral", "text": "Teie meelekindluse skoor on keskmine. See tähendab, et olete mõistlikult usaldusväärne, organiseeritud ja enesekontrolliga." },
+      { "score": "high", "text": "Teie meelekindluse skoor on kõrge. See tähendab, et seate selgeid eesmärke ja püüdlete nende poole kindlameelselt. Inimesed peavad teid usaldusväärseks ja töökaks." }
+    ],
+    "facets": [
+      { "facet": 1, "title": "Eneseefektiivsus", "text": "Kirjeldab usku oma võimesse asju korda saata. Kõrge skooriga isikud usuvad, et neil on edu saavutamiseks vajalik intelligentsus ja enesekontroll. Madala skooriga isikud ei tunne end tõhusana." },
+      { "facet": 2, "title": "Korrastatus", "text": "Kõrge skooriga isikud on hästi organiseeritud. Nad eelistavad elada rutiinide ja graafikute järgi. Madala skooriga isikud kipuvad olema segamini ja hajutatud." },
+      { "facet": 3, "title": "Kohusetunne", "text": "Peegeldab inimese kohuse- ja vastutustunnet. Kõrge skooriga isikutel on tugev moraalne kohusetunne. Madala skooriga isikud peavad reegleid liigselt piiravaks." },
+      { "facet": 4, "title": "Saavutustele orienteeritus", "text": "Kõrge skooriga isikud pingutavad edu nimel. Nende soov olla edukas hoiab neid kursil. Madala skooriga isikud lepivad minimaalse tööga." },
+      { "facet": 5, "title": "Enesedistsipliin", "text": "Võime jätkata rasket tööd kuni selle lõpuni. Kõrge enesedistsipliiniga inimesed suudavad ületada vastuseisu ja püsida kursil hoolimata segajatest." },
+      { "facet": 6, "title": "Ettevaatlikkus", "text": "Kaldumus mõelda võimalused läbi enne tegutsemist. Kõrge skooriga isikud võtavad otsustamiseks aega. Madala skooriga isikud ütlevad või teevad sageli esimest asja, mis pähe tuleb." }
+    ],
+    "translated_by": "translated by Gemini"
+  },
+  {
+    "domain": "E",
+    "title": "Ekstravertsus (Extraversion)",
+    "shortDescription": "Ekstravertsust iseloomustab selge seotus välismaailmaga.",
+    "description": "Ekstraverdid naudivad inimeste seltskonda, on täis energiat ja kogevad sageli positiivseid emotsioone. Nad on entusiastlikud ja tegevusele orienteeritud. Gruppides meeldib neile rääkida, end kehtestada ja tähelepanu tõmmata. <br /><br /> Introvertidel puudub ekstravertide ülevoolavus ja energiatase. Nad on pigem vaiksed, tagasihoidlikud ja sotsiaalsest maailmast eemalolevad. Seda ei tohiks tõlgendada ujeduse või depressioonina; introvert vajab lihtsalt vähem stimulatsiooni kui ekstravert ja eelistab olla üksi. <br /><br /> Introvertide iseseisvust ja reserveeritust peetakse vahel ekslikult ebasõbralikkuseks. Tegelikkuses on sotsiaalne introvert approachedes üsna meeldiv.",
+    "results": [
+      { "score": "low", "text": "Teie ekstravertsuse skoor on madal, mis viitab sellele, et olete introvertne, reserveeritud ja vaikne. Naudite üksindust ja sotsiaalsus piirdub väheste lähedaste sõpradega." },
+      { "score": "neutral", "text": "Teie ekstravertsuse skoor on keskmine, mis tähendab, et te pole ei eraklik ega liigselt jutukas. Naudite aega teistega, kuid ka üksi olemist." },
+      { "score": "high", "text": "Teie ekstravertsuse skoor on kõrge, mis viitab sellele, et olete seltskondlik, energiline ja elav. Eelistate olla inimeste läheduses enamiku ajast." }
+    ],
+    "facets": [
+      { "facet": 1, "title": "Sõbralikkus", "text": "Sõbralikele inimestele meeldivad teised inimesed ja nad näitavad seda välja. Nad leiavad kiiresti sõpru. Madala skooriga isikud on pigem distantsed ja reserveeritud." },
+      { "facet": 2, "title": "Seltskondlikkus", "text": "Seltskondlikud inimesed leiavad teiste seltskonna stimuleerivana. Nad naudivad rahvahulki. Madala skooriga isikud tunnevad end suurtes hulkades häirituna ja väldivad neid." },
+      { "facet": 3, "title": "Enesekehtestamine", "text": "Kõrge skooriga isikutele meeldib rääkida ja tegevusi juhtida. Nad on sageli grupis liidrid. Madala skooriga isikud räägivad vähem ja lasevad teistel juhtida." },
+      { "facet": 4, "title": "Aktiivsustase", "text": "Aktiivsed isikud elavad kiiret ja tegusat elu. Nad liiguvad kiiresti ja on kaasatud paljudesse tegevustesse. Madala skooriga isikud eelistavad aeglasemat ja rahulikumat tempot." },
+      { "facet": 5, "title": "Põnevuse otsimine", "text": "Kõrge skooriga isikutel hakkab kergesti igav ilma tugeva stimulatsioonita. Nad armastavad riske ja põnevust. Madala skooriga isikud on mürast ja saginast pigem häiritud." },
+      { "facet": 6, "title": "Rõõmsameelsus", "text": "Mõõdab positiivset meeleolu. Kõrge skooriga isikud kogevad laia skaalat positiivseid tundeid nagu õnn, entusiasm ja optimism. Madala skooriga isikud ei ole nii elavad." }
+    ],
+    "translated_by": "translated by Gemini"
+  },
+  {
+    "domain": "N",
+    "title": "Neurotism (Neuroticism)",
+    "shortDescription": "Neurotism viitab kalduvusele kogeda negatiivseid tundeid.",
+    "description": "Freud kasutas algselt mõistet neuroos, et kirjeldada seisundit, mida iseloomustab vaimne distress ja emotsionaalsed kannatused. Tänapäeval viitab neurotism kalduvusele kogeda negatiivseid tundeid. <br /><br /> Kõrge neurotismiga isikud võivad kogeda ärevust, viha või depressiooni. Nad on emotsionaalselt reaktiivsed. Nad reageerivad emotsionaalselt sündmustele, mis enamikku ei mõjutaks. <br /><br /> Nende negatiivsed reaktsioonid kipuvad kestma kaua, mis tähendab, et nad on sageli halvas tujus. Need probleemid võivad vähendada võimet mõelda selgelt ja tulla toime stressiga.",
+    "results": [
+      { "score": "low", "text": "Teie neurotismi skoor on madal, mis viitab sellele, et olete erakordselt rahulik, tasakaalukas ja raskesti häiritav. Te ei reageeri tugevate emotsioonidega isegi stressirohketes olukordades." },
+      { "score": "neutral", "text": "Teie neurotismi skoor on keskmine, mis viitab tüüpilisele emotsionaalsele reaktiivsusele. Stressirohked olukorrad on häirivad, kuid suudate neist üldiselt üle saada." },
+      { "score": "high", "text": "Teie neurotismi skoor on kõrge, mis viitab sellele, et teid on lihtne endast välja viia. Inimesed peavad teid tundlikuks ja emotsionaalseks." }
+    ],
+    "facets": [
+      { "facet": 1, "title": "Ärevus", "text": "Ärevad isikud tunnevad sageli, et midagi halba on juhtumas. Nad tunnevad end pinges ja närvilisena. Madala skooriga isikud on üldiselt rahulikud ja kartmatud." },
+      { "facet": 2, "title": "Viha", "text": "Kõrge skooriga isikud vihastavad, kui asjad ei lähe nende soovide kohaselt. Nad on tundlikud ebaõigluse suhtes. Madala skooriga isikud ei vihastu sageli." },
+      { "facet": 3, "title": "Depressioon", "text": "Mõõdab kalduvust tunda kurbust ja heidutatust. Kõrge skooriga isikutel puudub energia. Madala skooriga isikud on neist tundest vabad." },
+      { "facet": 4, "title": "Eneseteadlikkus", "text": "Tundlikkus selle suhtes, mida teised arvavad. Hirm tõrjumise ees muudab nad ujedaks ja ebamugavaks. Madala skooriga isikud ei tunne, et kõik neid jälgiksid." },
+      { "facet": 5, "title": "Mõõdutus", "text": "Tugevad isud, millele on raske vastu panna. Nad on orienteeritud lühiajalistele mõnudel. Madala skooriga isikud ei koge vastupandamatuid isusid." },
+      { "facet": 6, "title": "Haavatavus", "text": "Kõrge skooriga isikud kogevad paanikat ja abitust surve all. Madala skooriga isikud tunnevad end enesekindlamalt ja mõtlevad selgemalt ka stressis olles." }
+    ],
+    "translated_by": "translated by Gemini"
+  },
+  {
+    "domain": "O",
+    "title": "Avatus kogemustele (Openness To Experience)",
+    "shortDescription": "Avatus kogemustele kirjeldab kognitiivset stiili, mis eristab loovaid inimesi tavapärastest.",
+    "description": "Avatud inimesed on intellektuaalselt uudishimulikud, hindavad kunsti ja on tundlikud ilu suhtes. Nad kipuvad mõtlema ja tegutsema individuaalselt. <br /><br /> See faktor on seotud ka sümbolites ja abstraktsioonides mõtlemisega. See võib väljenduda matemaatilises, loogilises või kunstilises tegevuses. <br /><br /> Madala skooriga isikutel on kitsamad huvid. Nad eelistavad lihtsat ja ilmset keerulisele ja peenele. Nad võivad vaadata kunsti ja teadust kahtlusega. <br /><br /> Avatust peetakse sageli tervislikumaks, kuid mõlemad stiilid on kasulikud erinevates keskkondades. Avatud stiil sobib professorile, suletud aga näiteks politseitöösse või müüki.",
+    "results": [
+      { "score": "low", "text": "Teie avatus kogemustele on madal, mis viitab sellele, et eelistate mõelda lihtsatel terminitel. Teised peavad teid praktiliseks ja konservatiivseks." },
+      { "score": "neutral", "text": "Teie avatus kogemustele on keskmine. Naudite traditsioone, kuid olete valmis proovima uut. Teie mõtlemine pole ei liiga lihtne ega keeruline." },
+      { "score": "high", "text": "Teie avatus kogemustele on kõrge, mis viitab sellele, et naudite uudsust ja vaheldust. Olete uudishimulik, ettekujutusvõimeline ja loov." }
+    ],
+    "facets": [
+      { "facet": 1, "title": "Kujutlusvõime", "text": "Kõrge skooriga isikud kasutavad fantaasiat, et luua huvitavam maailm. Madala skooriga isikud on orienteeritud faktidele, mitte fantaasiale." },
+      { "facet": 2, "title": "Kunstilised huvid", "text": "Armastavad ilu nii kunstis kui looduses. Nad süvenevad kergesti kunstisündmustesse. Madala skooriga isikutel puudub esteetiline tundlikkus." },
+      { "facet": 3, "title": "Emotsionaalsus", "text": "Hea ligipääs oma tunnetele ja teadlikkus neist. Madala skooriga isikud on vähem teadlikud oma tunnetest ega väljenda neid avalikult." },
+      { "facet": 4, "title": "Seikluslikkus", "text": "Soov proovida uusi tegevusi ja reisida. Rutiin on igav. Madala skooriga isikud eelistavad tuttavat rutiini." },
+      { "facet": 5, "title": "Intellekt", "text": "Armastus ideedega mängimise vastu. Avatud uutele ideedele ja vaidlustele. Madala skooriga isikud eelistavad tegeleda inimeste või asjadega, mitte ideedega." },
+      { "facet": 6, "title": "Liberaalsus", "text": "Valmidus esitada väljakutseid autoriteetidele ja traditsioonilistele väärtustele. Konservatiivid eelistavad turvalisust ja stabiilsust." }
+    ],
+    "translated_by": "translated by Gemini"
+  }
+]

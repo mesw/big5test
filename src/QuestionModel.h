@@ -36,6 +36,7 @@ public:
     Q_INVOKABLE QVariantMap getQuestion(int index) const;
     Q_INVOKABLE QVariantList getResultsTemplate(const QString &langCode) const;
     Q_INVOKABLE QVariantList getChoices(const QString &langCode) const;
+    Q_INVOKABLE QVariantMap getUiTranslations(const QString &langCode) const;
 
 signals:
     void countChanged();
