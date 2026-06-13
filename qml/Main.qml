@@ -305,6 +305,18 @@ ApplicationWindow {
                     Layout.alignment: Qt.AlignHCenter
                 }
 
+                Label {
+                    text: "<b>Privacy Note:</b> Your answers are calculated entirely on your device and are never transmitted to any server. No personal data is stored.<br><a href='https://github.com/mesw/big5test'>View the Source Code on GitHub</a>"
+                    font.pixelSize: 13
+                    horizontalAlignment: Text.AlignHCenter
+                    wrapMode: Text.WordWrap
+                    Layout.alignment: Qt.AlignHCenter
+                    Layout.fillWidth: true
+                    Layout.topMargin: 20
+                    Layout.bottomMargin: 10
+                    onLinkActivated: function(link) { Qt.openUrlExternally(link) }
+                }
+
                 Button {
                     text: testController.currentQuestionIndex > 0 ? (uiTranslations.resume_button || "Resume Test") : (uiTranslations.start_button || "Start Test")
                     font.pixelSize: 18
