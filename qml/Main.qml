@@ -40,6 +40,105 @@ ApplicationWindow {
         uiTranslations = questionModel.getUiTranslations(currentLanguageCode)
     }
 
+    Dialog {
+        id: aboutDialog
+        x: Math.round((mainWindow.width - width) / 2)
+        y: Math.round((mainWindow.height - height) / 2)
+        title: "About Big Five Personality Test"
+        modal: true
+        standardButtons: Dialog.Ok
+
+        ColumnLayout {
+            spacing: 15
+
+            Label {
+                text: "<b>License:</b> GPL v3<br/>This software is free and open source."
+                font.pixelSize: 14
+            }
+            
+            Label {
+                text: "Based on data and scoring logic from:<br/><a href='https://github.com/rubynor/bigfive-web'>rubynor/bigfive-web</a>"
+                font.pixelSize: 14
+                onLinkActivated: function(link) { Qt.openUrlExternally(link) }
+            }
+
+            Label {
+                text: "Built with the <a href='https://www.qt.io/'>Qt Framework</a>"
+                font.pixelSize: 14
+                onLinkActivated: function(link) { Qt.openUrlExternally(link) }
+            }
+        }
+    }
+
+    Dialog {
+        id: exportDialog
+        x: Math.round((mainWindow.width - width) / 2)
+        y: Math.round((mainWindow.height - height) / 2)
+        width: Math.min(600, mainWindow.width - 40)
+        title: "Export Answers"
+        modal: true
+        standardButtons: Dialog.Ok
+
+        ColumnLayout {
+            anchors.fill: parent
+            spacing: 15
+
+            Label {
+                text: "Copy this code to save your progress:"
+                font.pixelSize: 14
+            }
+
+            TextArea {
+                id: exportTextArea
+                Layout.fillWidth: true
+                readOnly: true
+                wrapMode: Text.WrapAnywhere
+                font.family: "monospace"
+            }
+        }
+    }
+
+    Dialog {
+        id: importDialog
+        x: Math.round((mainWindow.width - width) / 2)
+        y: Math.round((mainWindow.height - height) / 2)
+        width: Math.min(600, mainWindow.width - 40)
+        title: "Import Answers"
+        modal: true
+        standardButtons: Dialog.Ok | Dialog.Cancel
+
+        ColumnLayout {
+            anchors.fill: parent
+            spacing: 15
+
+            Label {
+                text: "Paste your code to resume your test:"
+                font.pixelSize: 14
+            }
+
+            TextArea {
+                id: importTextArea
+                Layout.fillWidth: true
+                wrapMode: Text.WrapAnywhere
+                font.family: "monospace"
+            }
+        }
+
+        onAccepted: {
+            if (importTextArea.text.trim() !== "") {
+                var success = testController.importAnswers(importTextArea.text.trim());
+                if (success) {
+                    if (testController.testCompleted) {
+                        stackLayout.currentIndex = 2; // Jump to results if completed
+                    } else {
+                        stackLayout.currentIndex = 1; // Jump to questions
+                    }
+                }
+                importTextArea.text = "";
+            }
+        }
+    }
+
     // --- Global Header ---
     Item {
         id: globalHeader
@@ -83,6 +182,12 @@ ApplicationWindow {
             anchors.verticalCenter: parent.verticalCenter
             anchors.rightMargin: 15
             spacing: 10
+
+            Button {
+                text: "ℹ Info"
+                flat: true
+                onClicked: aboutDialog.open()
+            }
 
             Label {
                 text: "Dark Mode"
@@ -201,12 +306,49 @@ ApplicationWindow {
                 }
 
                 Button {
-                    text: uiTranslations.start_button || "Start Test"
+                    text: testController.currentQuestionIndex > 0 ? (uiTranslations.resume_button || "Resume Test") : (uiTranslations.start_button || "Start Test")
                     font.pixelSize: 18
                     Layout.alignment: Qt.AlignHCenter
                     Layout.preferredWidth: 200
                     Layout.preferredHeight: 50
-                    onClicked: stackLayout.currentIndex = 1
+                    onClicked: {
+                        if (testController.testCompleted) {
+                            stackLayout.currentIndex = 2
+                        } else {
+                            stackLayout.currentIndex = 1
+                        }
+                    }
+                }
+
+                RowLayout {
+                    Layout.alignment: Qt.AlignHCenter
+                    spacing: 15
+                    visible: testController.currentQuestionIndex > 0
+
+                    Button {
+                        text: "Reset Progress"
+                        flat: true
+                        onClicked: {
+                            testController.resetProgress()
+                            stackLayout.currentIndex = 0
+                        }
+                    }
+                    Button {
+                        text: "Export"
+                        flat: true
+                        onClicked: {
+                            exportTextArea.text = testController.exportAnswers()
+                            exportDialog.open()
+                        }
+                    }
+                }
+
+                Button {
+                    text: "Import"
+                    flat: true
+                    visible: testController.currentQuestionIndex === 0
+                    Layout.alignment: Qt.AlignHCenter
+                    onClicked: importDialog.open()
                 }
             }
         }
@@ -275,6 +417,13 @@ ApplicationWindow {
                         onClicked: submit(5); 
                         width: Math.max(160, (parent.width - 40) / 5) 
                     }
+                }
+
+                Button {
+                    text: "Cheat (Auto-fill randomly)"
+                    font.pixelSize: 14
+                    Layout.alignment: Qt.AlignHCenter
+                    onClicked: cheat()
                 }
                 
                 Item { Layout.fillHeight: true } // Spacer
@@ -382,6 +531,27 @@ ApplicationWindow {
                         }
                     }
                 }
+
+                RowLayout {
+                    Layout.alignment: Qt.AlignHCenter
+                    spacing: 20
+
+                    Button {
+                        text: "Export Answers"
+                        onClicked: {
+                            exportTextArea.text = testController.exportAnswers()
+                            exportDialog.open()
+                        }
+                    }
+
+                    Button {
+                        text: "Retake Test"
+                        onClicked: {
+                            testController.resetProgress()
+                            stackLayout.currentIndex = 0
+                        }
+                    }
+                }
             }
         }
     }
@@ -398,5 +568,12 @@ ApplicationWindow {
         
         var finalScore = (keyed === "minus") ? (6 - rawScore) : rawScore;
         testController.submitAnswer(domain, facet, finalScore);
+    }
+
+    function cheat() {
+        while (testController.currentQuestionIndex < questionModel.count) {
+            var randomRawScore = Math.floor(Math.random() * 5) + 1; // 1 to 5
+            submit(randomRawScore);
+        }
     }
 }

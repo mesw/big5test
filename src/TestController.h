@@ -26,12 +26,18 @@ public:
     Q_INVOKABLE void submitAnswer(const QString &domain, int facet, int score);
     Q_INVOKABLE QVariantMap calculateResults();
 
+    Q_INVOKABLE void resetProgress();
+    Q_INVOKABLE QString exportAnswers() const;
+    Q_INVOKABLE bool importAnswers(const QString &data);
+
 signals:
     void currentQuestionIndexChanged();
     void testCompletedChanged();
 
 private:
     QString determineResultLabel(int score, int count) const;
+    void saveProgress();
+    void loadProgress();
 
     int m_currentQuestionIndex = 0;
     bool m_testCompleted = false;

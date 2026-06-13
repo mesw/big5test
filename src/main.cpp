@@ -8,6 +8,9 @@ int main(int argc, char *argv[])
 {
     QGuiApplication app(argc, argv);
 
+    QCoreApplication::setOrganizationName("Big5Org");
+    QCoreApplication::setApplicationName("Big5Wasm");
+
     QQuickStyle::setStyle("Material");
 
     // Register our C++ classes to QML
