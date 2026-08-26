@@ -51,28 +51,12 @@ QHash<int, QByteArray> QuestionModel::roleNames() const
     return roles;
 }
 
-QVariantList QuestionModel::getAvailableLanguages() const
+QJsonObject QuestionModel::loadJsonObject(const QString &resourcePath)
 {
-    QFile file(":/qt/qml/Big5App/data/languages.json");
+    QFile file(resourcePath);
     if (!file.open(QIODevice::ReadOnly | QIODevice::Text)) {
-        return QVariantList();
-    }
-    QByteArray fileData = file.readAll();
-    file.close();
-
-    QJsonDocument jsonDoc = QJsonDocument::fromJson(fileData);
-    if (jsonDoc.isArray()) {
-        return jsonDoc.array().toVariantList();
-    }
-    return QVariantList();
-}
-
-void QuestionModel::loadQuestions(const QString &langCode)
-{
-    QFile file(":/qt/qml/Big5App/data/questions.json");
-    if (!file.open(QIODevice::ReadOnly | QIODevice::Text)) {
-        qWarning() << "Could not open questions.json for reading.";
-        return;
+        qWarning() << "Could not open" << resourcePath << "for reading.";
+        return QJsonObject();
     }
 
     QByteArray fileData = file.readAll();
@@ -81,22 +65,101 @@ void QuestionModel::loadQuestions(const QString &langCode)
     QJsonParseError parseError;
     QJsonDocument jsonDoc = QJsonDocument::fromJson(fileData, &parseError);
     if (parseError.error != QJsonParseError::NoError) {
-        qWarning() << "JSON parse error:" << parseError.errorString();
-        return;
+        qWarning() << "JSON parse error in" << resourcePath << ":" << parseError.errorString();
+        return QJsonObject();
     }
 
     if (!jsonDoc.isObject()) {
-        qWarning() << "questions.json is not a JSON object.";
-        return;
+        qWarning() << resourcePath << "is not a JSON object.";
+        return QJsonObject();
     }
 
-    QJsonObject allQuestions = jsonDoc.object();
+    return jsonDoc.object();
+}
+
+QJsonArray QuestionModel::loadJsonArray(const QString &resourcePath)
+{
+    QFile file(resourcePath);
+    if (!file.open(QIODevice::ReadOnly | QIODevice::Text)) {
+        qWarning() << "Could not open" << resourcePath << "for reading.";
+        return QJsonArray();
+    }
+
+    QByteArray fileData = file.readAll();
+    file.close();
+
+    QJsonParseError parseError;
+    QJsonDocument jsonDoc = QJsonDocument::fromJson(fileData, &parseError);
+    if (parseError.error != QJsonParseError::NoError) {
+        qWarning() << "JSON parse error in" << resourcePath << ":" << parseError.errorString();
+        return QJsonArray();
+    }
+
+    if (!jsonDoc.isArray()) {
+        qWarning() << resourcePath << "is not a JSON array.";
+        return QJsonArray();
+    }
+
+    return jsonDoc.array();
+}
+
+void QuestionModel::ensureLanguagesLoaded() const
+{
+    if (m_languagesLoaded) return;
+    m_languagesLoaded = true;
+
+    QJsonArray arr = loadJsonArray(":/qt/qml/Big5App/data/languages.json");
+    m_availableLanguages = arr.toVariantList();
+}
+
+void QuestionModel::ensureQuestionsLoaded() const
+{
+    if (m_questionsLoaded) return;
+    m_questionsLoaded = true;
+
+    m_allQuestions = loadJsonObject(":/qt/qml/Big5App/data/questions.json");
+}
+
+void QuestionModel::ensureResultsLoaded() const
+{
+    if (m_resultsLoaded) return;
+    m_resultsLoaded = true;
+
+    m_allResults = loadJsonObject(":/qt/qml/Big5App/data/results.json");
+}
+
+void QuestionModel::ensureChoicesLoaded() const
+{
+    if (m_choicesLoaded) return;
+    m_choicesLoaded = true;
+
+    m_allChoices = loadJsonObject(":/qt/qml/Big5App/data/choices.json");
+}
+
+void QuestionModel::ensureUiTranslationsLoaded() const
+{
+    if (m_uiTranslationsLoaded) return;
+    m_uiTranslationsLoaded = true;
+
+    m_allUiTranslations = loadJsonObject(":/qt/qml/Big5App/data/ui_translations.json");
+}
+
+QVariantList QuestionModel::getAvailableLanguages() const
+{
+    ensureLanguagesLoaded();
+    return m_availableLanguages;
+}
+
+void QuestionModel::loadQuestions(const QString &langCode)
+{
+    ensureQuestionsLoaded();
+
     QJsonArray langQuestions;
-    if (allQuestions.contains(langCode) && allQuestions[langCode].isArray()) {
-        langQuestions = allQuestions[langCode].toArray();
-    } else if (allQuestions.contains("en") && allQuestions["en"].isArray()) {
+    if (m_allQuestions.contains(langCode) && m_allQuestions[langCode].isArray()) {
+        langQuestions = m_allQuestions[langCode].toArray();
+    } else if (m_allQuestions.contains("en") && m_allQuestions["en"].isArray()) {
         qWarning() << "Questions for language" << langCode << "not found. Falling back to 'en'.";
-        langQuestions = allQuestions["en"].toArray();
+        langQuestions = m_allQuestions["en"].toArray();
     } else {
         qWarning() << "No questions found for language" << langCode << "and no English fallback.";
         return;
@@ -104,6 +167,7 @@ void QuestionModel::loadQuestions(const QString &langCode)
 
     beginResetModel();
     m_questions.clear();
+    m_questions.reserve(langQuestions.size());
 
     for (const QJsonValue &val : langQuestions) {
         if (!val.isObject()) continue;
@@ -141,33 +205,13 @@ QVariantMap QuestionModel::getQuestion(int index) const
 
 QVariantList QuestionModel::getResultsTemplate(const QString &langCode) const
 {
-    QFile file(":/qt/qml/Big5App/data/results.json");
-    if (!file.open(QIODevice::ReadOnly | QIODevice::Text)) {
-        qWarning() << "Could not open results.json for reading.";
-        return QVariantList();
-    }
+    ensureResultsLoaded();
 
-    QByteArray fileData = file.readAll();
-    file.close();
-
-    QJsonParseError parseError;
-    QJsonDocument jsonDoc = QJsonDocument::fromJson(fileData, &parseError);
-    if (parseError.error != QJsonParseError::NoError) {
-        qWarning() << "JSON parse error in results:" << parseError.errorString();
-        return QVariantList();
-    }
-
-    if (!jsonDoc.isObject()) {
-        qWarning() << "results.json is not a JSON object.";
-        return QVariantList();
-    }
-
-    QJsonObject allResults = jsonDoc.object();
-    if (allResults.contains(langCode) && allResults[langCode].isArray()) {
-        return allResults[langCode].toArray().toVariantList();
-    } else if (allResults.contains("en") && allResults["en"].isArray()) {
+    if (m_allResults.contains(langCode) && m_allResults[langCode].isArray()) {
+        return m_allResults[langCode].toArray().toVariantList();
+    } else if (m_allResults.contains("en") && m_allResults["en"].isArray()) {
         qWarning() << "Results for language" << langCode << "not found. Falling back to 'en'.";
-        return allResults["en"].toArray().toVariantList();
+        return m_allResults["en"].toArray().toVariantList();
     }
 
     return QVariantList();
@@ -175,29 +219,20 @@ QVariantList QuestionModel::getResultsTemplate(const QString &langCode) const
 
 QVariantList QuestionModel::getChoices(const QString &langCode) const
 {
-    QFile file(":/qt/qml/Big5App/data/choices.json");
-    if (!file.open(QIODevice::ReadOnly | QIODevice::Text)) {
-        return QVariantList();
-    }
-    QByteArray fileData = file.readAll();
-    file.close();
+    ensureChoicesLoaded();
 
-    QJsonDocument jsonDoc = QJsonDocument::fromJson(fileData);
-    if (!jsonDoc.isObject()) return QVariantList();
-
-    QJsonObject allChoices = jsonDoc.object();
     QJsonObject langChoices;
-    
-    if (allChoices.contains(langCode) && allChoices[langCode].isObject()) {
-        langChoices = allChoices[langCode].toObject();
-    } else if (allChoices.contains("en") && allChoices["en"].isObject()) {
-        langChoices = allChoices["en"].toObject();
+    if (m_allChoices.contains(langCode) && m_allChoices[langCode].isObject()) {
+        langChoices = m_allChoices[langCode].toObject();
+    } else if (m_allChoices.contains("en") && m_allChoices["en"].isObject()) {
+        langChoices = m_allChoices["en"].toObject();
     } else {
         return QVariantList{"1", "2", "3", "4", "5"};
     }
 
     QJsonArray plusArr = langChoices["plus"].toArray();
     QVariantList texts;
+    texts.reserve(plusArr.size());
     for (const QJsonValue &v : plusArr) {
         texts.append(v.toObject()["text"].toString());
     }
@@ -206,21 +241,12 @@ QVariantList QuestionModel::getChoices(const QString &langCode) const
 
 QVariantMap QuestionModel::getUiTranslations(const QString &langCode) const
 {
-    QFile file(":/qt/qml/Big5App/data/ui_translations.json");
-    if (!file.open(QIODevice::ReadOnly | QIODevice::Text)) {
-        return QVariantMap();
-    }
-    QByteArray fileData = file.readAll();
-    file.close();
+    ensureUiTranslationsLoaded();
 
-    QJsonDocument jsonDoc = QJsonDocument::fromJson(fileData);
-    if (!jsonDoc.isObject()) return QVariantMap();
-
-    QJsonObject allUi = jsonDoc.object();
-    if (allUi.contains(langCode) && allUi[langCode].isObject()) {
-        return allUi[langCode].toObject().toVariantMap();
-    } else if (allUi.contains("en") && allUi["en"].isObject()) {
-        return allUi["en"].toObject().toVariantMap();
+    if (m_allUiTranslations.contains(langCode) && m_allUiTranslations[langCode].isObject()) {
+        return m_allUiTranslations[langCode].toObject().toVariantMap();
+    } else if (m_allUiTranslations.contains("en") && m_allUiTranslations["en"].isObject()) {
+        return m_allUiTranslations["en"].toObject().toVariantMap();
     }
 
     return QVariantMap();

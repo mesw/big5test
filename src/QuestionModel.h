@@ -4,6 +4,9 @@
 #include <QString>
 #include <QVariantMap>
 
+#include <QJsonObject>
+#include <QJsonArray>
+
 struct QuestionData {
     QString id;
     QString text;
@@ -42,5 +45,26 @@ signals:
     void countChanged();
 
 private:
+    void ensureLanguagesLoaded() const;
+    void ensureQuestionsLoaded() const;
+    void ensureResultsLoaded() const;
+    void ensureChoicesLoaded() const;
+    void ensureUiTranslationsLoaded() const;
+
+    static QJsonObject loadJsonObject(const QString &resourcePath);
+    static QJsonArray loadJsonArray(const QString &resourcePath);
+
     QList<QuestionData> m_questions;
+
+    mutable bool m_languagesLoaded = false;
+    mutable bool m_questionsLoaded = false;
+    mutable bool m_resultsLoaded = false;
+    mutable bool m_choicesLoaded = false;
+    mutable bool m_uiTranslationsLoaded = false;
+
+    mutable QVariantList m_availableLanguages;
+    mutable QJsonObject m_allQuestions;
+    mutable QJsonObject m_allResults;
+    mutable QJsonObject m_allChoices;
+    mutable QJsonObject m_allUiTranslations;
 };

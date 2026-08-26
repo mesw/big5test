@@ -77,7 +77,32 @@ ApplicationWindow {
         width: Math.min(600, mainWindow.width - 40)
         title: "Export Answers"
         modal: true
-        standardButtons: Dialog.Ok
+        
+        footer: RowLayout {
+            Layout.alignment: Qt.AlignRight
+            spacing: 10
+            
+            Button {
+                id: copyButton
+                text: "Copy"
+                onClicked: {
+                    testController.copyToClipboard(exportTextLabel.text)
+                    copyButton.text = "Copied!"
+                    var timer = Qt.createQmlObject("import QtQuick; Timer {}", copyButton);
+                    timer.interval = 1500;
+                    timer.repeat = false;
+                    timer.triggered.connect(function() {
+                        copyButton.text = "Copy";
+                        timer.destroy();
+                    });
+                    timer.start();
+                }
+            }
+            Button {
+                text: "Close"
+                onClicked: exportDialog.close()
+            }
+        }
 
         ColumnLayout {
             anchors.fill: parent
@@ -88,12 +113,21 @@ ApplicationWindow {
                 font.pixelSize: 14
             }
 
-            TextArea {
-                id: exportTextArea
+            ScrollView {
                 Layout.fillWidth: true
-                readOnly: true
-                wrapMode: Text.WrapAnywhere
-                font.family: "monospace"
+                Layout.preferredHeight: 80
+                clip: true
+
+                Text {
+                    id: exportTextLabel
+                    width: parent.width
+                    text: ""
+                    wrapMode: Text.WrapAnywhere
+                    font.family: "monospace"
+                    font.pixelSize: 13
+
+                //selectByMouse: true
+                }
             }
         }
     }
@@ -105,7 +139,24 @@ ApplicationWindow {
         width: Math.min(600, mainWindow.width - 40)
         title: "Import Answers"
         modal: true
-        standardButtons: Dialog.Ok | Dialog.Cancel
+
+        footer: DialogButtonBox {
+            Button {
+                text: "Paste"
+                DialogButtonBox.buttonRole: DialogButtonBox.ActionRole
+                onClicked: {
+                    importTextArea.text = testController.pasteFromClipboard()
+                }
+            }
+            Button {
+                text: "Import"
+                DialogButtonBox.buttonRole: DialogButtonBox.AcceptRole
+            }
+            Button {
+                text: "Cancel"
+                DialogButtonBox.buttonRole: DialogButtonBox.RejectRole
+            }
+        }
 
         ColumnLayout {
             anchors.fill: parent
@@ -206,6 +257,7 @@ ApplicationWindow {
 
     TestController {
         id: testController
+        questionModel: questionModel
         onTestCompletedChanged: {
             if (testCompleted) {
                 generateFinalResults();
@@ -349,7 +401,7 @@ ApplicationWindow {
                         text: "Export"
                         flat: true
                         onClicked: {
-                            exportTextArea.text = testController.exportAnswers()
+                            exportTextLabel.text = testController.exportAnswers()
                             exportDialog.open()
                         }
                     }
@@ -551,7 +603,7 @@ ApplicationWindow {
                     Button {
                         text: "Export Answers"
                         onClicked: {
-                            exportTextArea.text = testController.exportAnswers()
+                            exportTextLabel.text = testController.exportAnswers()
                             exportDialog.open()
                         }
                     }

@@ -1,10 +1,14 @@
 #include "TestController.h"
+#include "QuestionModel.h"
 #include <QVariant>
 #include <QDebug>
 #include <QSettings>
 #include <QJsonDocument>
 #include <QJsonArray>
 #include <QJsonObject>
+#include <QStringList>
+#include <QGuiApplication>
+#include <QClipboard>
 
 TestController::TestController(QObject *parent)
     : QObject(parent)
@@ -28,6 +32,19 @@ void TestController::setCurrentQuestionIndex(int index)
 bool TestController::testCompleted() const
 {
     return m_testCompleted;
+}
+
+QuestionModel* TestController::questionModel() const
+{
+    return m_questionModel;
+}
+
+void TestController::setQuestionModel(QuestionModel *model)
+{
+    if (m_questionModel != model) {
+        m_questionModel = model;
+        emit questionModelChanged();
+    }
 }
 
 void TestController::saveProgress()
@@ -61,6 +78,7 @@ void TestController::loadProgress()
         if (doc.isArray()) {
             QJsonArray arr = doc.array();
             m_answers.clear();
+            m_answers.reserve(arr.size());
             for (const QJsonValue &val : arr) {
                 QJsonObject obj = val.toObject();
                 m_answers.append({
@@ -86,49 +104,57 @@ void TestController::resetProgress()
 
 QString TestController::exportAnswers() const
 {
-    QJsonArray answersArray;
+    QStringList scores;
+    scores.reserve(m_answers.size());
     for (const Answer &ans : m_answers) {
-        QJsonObject obj;
-        obj["d"] = ans.domain;
-        obj["f"] = ans.facet;
-        obj["s"] = ans.score;
-        answersArray.append(obj);
+        scores.append(QString::number(ans.score));
     }
     
-    QJsonObject stateObj;
-    stateObj["i"] = m_currentQuestionIndex;
-    stateObj["c"] = m_testCompleted;
-    stateObj["a"] = answersArray;
-
-    QJsonDocument doc(stateObj);
-    return QString::fromUtf8(doc.toJson(QJsonDocument::Compact).toBase64(QByteArray::Base64UrlEncoding | QByteArray::OmitTrailingEquals));
+    return QString("%1;%2;%3")
+        .arg(m_currentQuestionIndex)
+        .arg(m_testCompleted ? 1 : 0)
+        .arg(scores.join(""));
 }
 
 bool TestController::importAnswers(const QString &data)
 {
-    QByteArray decoded = QByteArray::fromBase64Encoding(data.toUtf8(), QByteArray::Base64UrlEncoding | QByteArray::OmitTrailingEquals).decoded;
-    if (decoded.isEmpty()) return false;
+    if (!m_questionModel) {
+        qWarning() << "Cannot import answers: QuestionModel is not set.";
+        return false;
+    }
 
-    QJsonDocument doc = QJsonDocument::fromJson(decoded);
-    if (!doc.isObject()) return false;
+    QStringList parts = data.split(';');
+    if (parts.size() != 3) return false;
 
-    QJsonObject stateObj = doc.object();
-    int newIndex = stateObj["i"].toInt();
-    bool newCompleted = stateObj["c"].toBool();
-    QJsonArray arr = stateObj["a"].toArray();
+    bool ok_index, ok_completed;
+    int newIndex = parts[0].toInt(&ok_index);
+    int completedFlag = parts[1].toInt(&ok_completed);
+
+    if (!ok_index || !ok_completed) return false;
+
+    QString scoresStr = parts[2];
+    if (scoresStr.length() != newIndex) return false; // Basic validation
 
     QList<Answer> newAnswers;
-    for (const QJsonValue &val : arr) {
-        QJsonObject obj = val.toObject();
+    newAnswers.reserve(newIndex);
+    for (int i = 0; i < newIndex; ++i) {
+        QVariantMap q = m_questionModel->getQuestion(i);
+        if (q.isEmpty()) {
+            qWarning() << "Could not get question" << i << "for import.";
+            return false;
+        }
+
+        int score = QString(scoresStr.at(i)).toInt();
+
         newAnswers.append({
-            obj["d"].toString(),
-            obj["f"].toInt(),
-            obj["s"].toInt()
+            q["domain"].toString(),
+            q["facet"].toInt(),
+            score
         });
     }
 
     m_currentQuestionIndex = newIndex;
-    m_testCompleted = newCompleted;
+    m_testCompleted = (completedFlag == 1);
     m_answers = newAnswers;
 
     saveProgress();
@@ -142,11 +168,9 @@ void TestController::submitAnswer(const QString &domain, int facet, int score)
 {
     m_answers.append({domain, facet, score});
     
-    // Automatically advance to the next question
     setCurrentQuestionIndex(m_currentQuestionIndex + 1);
 
-    // Assuming 120 questions for this specific test
-    if (m_currentQuestionIndex >= 120) {
+    if (m_questionModel && m_currentQuestionIndex >= m_questionModel->rowCount()) {
         m_testCompleted = true;
         emit testCompletedChanged();
     }
@@ -167,11 +191,20 @@ QString TestController::determineResultLabel(int score, int count) const
     return "neutral";
 }
 
+void TestController::copyToClipboard(const QString &text)
+{
+    QGuiApplication::clipboard()->setText(text);
+}
+
+QString TestController::pasteFromClipboard() const
+{
+    return QGuiApplication::clipboard()->text();
+}
+
 QVariantMap TestController::calculateResults()
 {
     QVariantMap results;
 
-    // First pass: aggregate scores and counts by domain and facet
     struct DomainData {
         int score = 0;
         int count = 0;
@@ -191,7 +224,6 @@ QVariantMap TestController::calculateResults()
         }
     }
 
-    // Second pass: build the final QVariantMap output structured similarly to the TS results
     for (auto it = domainMap.cbegin(); it != domainMap.cend(); ++it) {
         const QString &domainKey = it.key();
         const DomainData &dData = it.value();
